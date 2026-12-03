@@ -1461,5 +1461,584 @@
     "質問のしかたが学べる"
    ]
   ]
+ },
+ "rk_item_aff": "5867408e.a723d753.5867408f.9cd38db5",
+ "rk_items": {
+  "2040年の未来予測": {
+   "url": "https://item.rakuten.co.jp/book/18160385/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1663/9784296121663_1_41.jpg",
+   "me": 1213310,
+   "item": "21545661"
+  },
+  "2050年の世界": {
+   "url": "https://item.rakuten.co.jp/book/17507333/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8410/9784296118410_1_5.jpg",
+   "me": 1213310,
+   "item": "20961897"
+  },
+  "30分ファシリテーション": {
+   "url": "https://item.rakuten.co.jp/book/16980110/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4815/9784262174815_1_2.jpg",
+   "me": 1213310,
+   "item": "20537272"
+  },
+  "6年分を総復習！ 小学生の算数 おさらい計算ドリル": {
+   "url": "https://item.rakuten.co.jp/book/15560521/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0746/9784780420746.jpg",
+   "me": 1213310,
+   "item": "19230240"
+  },
+  "AIを使って考えるための全技術": {
+   "url": "https://item.rakuten.co.jp/book/18200894/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9488/9784478119488_1_2.jpg",
+   "me": 1213310,
+   "item": "21582115"
+  },
+  "AI時代の質問力 プロンプトリテラシー": {
+   "url": "https://item.rakuten.co.jp/book/17884634/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3459/9784798183459_1_117.jpg",
+   "me": 1213310,
+   "item": "21276848"
+  },
+  "AI英語学習法（岩波ジュニア新書）": {
+   "url": "https://item.rakuten.co.jp/book/18754024/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0165/9784005010165_1_7.jpg",
+   "me": 1213310,
+   "item": "22053980"
+  },
+  "AI英語革命": {
+   "url": "https://item.rakuten.co.jp/book/18290116/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3443/9784434363443_1_3.jpg",
+   "me": 1213310,
+   "item": "21660662"
+  },
+  "ChatGPT はじめてのプロンプトエンジニアリング": {
+   "url": "https://item.rakuten.co.jp/book/18120487/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7293/9784866367293_1_2.jpg",
+   "me": 1213310,
+   "item": "21507750"
+  },
+  "ChatGPTを使い尽くす！ 深津式プロンプト読本": {
+   "url": "https://item.rakuten.co.jp/book/17953362/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0930/9784296070930.jpg",
+   "me": 1213310,
+   "item": "21340533"
+  },
+  "ChatGPT英語学習術": {
+   "url": "https://item.rakuten.co.jp/book/18097958/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2214/9784757442214_1_5.jpg",
+   "me": 1213310,
+   "item": "21484270"
+  },
+  "Copilot 仕事術&時短技": {
+   "url": "https://item.rakuten.co.jp/book/18493274/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4240/9784297154240_1_36.jpg",
+   "me": 1213310,
+   "item": "21838962"
+  },
+  "Excel マクロ＆VBA やさしい教科書": {
+   "url": "https://item.rakuten.co.jp/book/18081399/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0430/9784815630430_1_10.jpg",
+   "me": 1213310,
+   "item": "21469103"
+  },
+  "Excel 最強の教科書［完全版］【2nd Edition】": {
+   "url": "https://item.rakuten.co.jp/book/17040284/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5666/9784815615666_1_7.jpg",
+   "me": 1213310,
+   "item": "20582182"
+  },
+  "Excelで学ぶデータ分析本格入門 改訂第２版": {
+   "url": "https://item.rakuten.co.jp/book/18489667/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5879/9784815635879_1_9.jpg",
+   "me": 1213310,
+   "item": "21835469"
+  },
+  "Excelピボットテーブル データ集計・分析の「引き出し」が増える本": {
+   "url": "https://item.rakuten.co.jp/book/17514694/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8738/9784798178738_1_118.jpg",
+   "me": 1213310,
+   "item": "20968369"
+  },
+  "Excel基本＆時短ワザ［完全版］": {
+   "url": "https://item.rakuten.co.jp/book/18222248/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1284/9784815631284_1_8.jpg",
+   "me": 1213310,
+   "item": "21599542"
+  },
+  "Excel関数全事典": {
+   "url": "https://item.rakuten.co.jp/book/18102302/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1186/9784295021186_1_2.jpg",
+   "me": 1213310,
+   "item": "21490391"
+  },
+  "Excel関数逆引き辞典パーフェクト 第3版": {
+   "url": "https://item.rakuten.co.jp/book/14283513/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6720/9784798146720.jpg",
+   "me": 1213310,
+   "item": "18058316"
+  },
+  "Google NotebookLM 即効活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18551178/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5995/9784297155995_1_26.jpg",
+   "me": 1213310,
+   "item": "21888883"
+  },
+  "Google NotebookLM 徹底活用術": {
+   "url": "https://item.rakuten.co.jp/book/18420245/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2413/9784534062413_1_2.jpg",
+   "me": 1213310,
+   "item": "21778886"
+  },
+  "Microsoft 365 Copilot 活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18570834/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0519/9784296080519_1_6.jpg",
+   "me": 1213310,
+   "item": "21904859"
+  },
+  "Microsoft 365 Copilot活用大全": {
+   "url": "https://item.rakuten.co.jp/book/18570834/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0519/9784296080519_1_6.jpg",
+   "me": 1213310,
+   "item": "21904859"
+  },
+  "Microsoft 365 Copilot踏み込み活用術": {
+   "url": "https://item.rakuten.co.jp/book/18401830/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3401/9784295023401_1_6.jpg",
+   "me": 1213310,
+   "item": "21764561"
+  },
+  "PowerPoint「最強」資料のデザイン教科書": {
+   "url": "https://item.rakuten.co.jp/book/16842797/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3574/9784297123574_1_2.jpg",
+   "me": 1213310,
+   "item": "20433545"
+  },
+  "PowerPoint資料作成 プロフェッショナルの大原則": {
+   "url": "https://item.rakuten.co.jp/book/18056481/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6375/9784297146375_1_60.jpg",
+   "me": 1213310,
+   "item": "21445213"
+  },
+  "「会議ファシリテーション」の基本がイチから身につく本": {
+   "url": "https://item.rakuten.co.jp/book/5532899/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7039/9784883997039.jpg",
+   "me": 1213310,
+   "item": "12850713"
+  },
+  "「文章術のベストセラー100冊」のポイントを1冊にまとめてみた。": {
+   "url": "https://item.rakuten.co.jp/book/16533135/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9065/9784822289065_1_4.jpg",
+   "me": 1213310,
+   "item": "20206372"
+  },
+  "いちからわかる！ 定年前後のお金と手続き": {
+   "url": "https://item.rakuten.co.jp/book/18639217/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4699/9784295024699_1_2.jpg",
+   "me": 1213310,
+   "item": "21963441"
+  },
+  "ここで差がつく！ 英文ライティングの技術": {
+   "url": "https://item.rakuten.co.jp/book/15377480/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2090/9784887842090.jpg",
+   "me": 1213310,
+   "item": "19030568"
+  },
+  "この一冊で全部わかる ChatGPT & Copilotの教科書": {
+   "url": "https://item.rakuten.co.jp/book/18530163/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1375/9784815641375_1_9.jpg",
+   "me": 1213310,
+   "item": "21870883"
+  },
+  "できるポケット 時短の王道 Excel関数全事典": {
+   "url": "https://item.rakuten.co.jp/book/18102302/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1186/9784295021186_1_2.jpg",
+   "me": 1213310,
+   "item": "21490391"
+  },
+  "はじめての生成AI ChatGPT「超」活用術": {
+   "url": "https://item.rakuten.co.jp/book/18005977/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1341/9784800721341_1_4.jpg",
+   "me": 1213310,
+   "item": "21388898"
+  },
+  "ほんとうのことを書く練習": {
+   "url": "https://item.rakuten.co.jp/book/18495906/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3867/9784478123867_1_2.jpg",
+   "me": 1213310,
+   "item": "21841280"
+  },
+  "まねして書ける企画書・提案書の作り方": {
+   "url": "https://item.rakuten.co.jp/book/6390712/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7645/9784820717645.jpg",
+   "me": 1213310,
+   "item": "13582092"
+  },
+  "るるぶお伊勢まいり": {
+   "url": "https://item.rakuten.co.jp/book/18056469/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3340/9784533163340_1_3.jpg",
+   "me": 1213310,
+   "item": "21445207"
+  },
+  "るるぶ函館 五稜郭'27": {
+   "url": "https://item.rakuten.co.jp/book/18459759/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9588/9784533169588_1_2.jpg",
+   "me": 1213310,
+   "item": "21809350"
+  },
+  "るるぶ北海道'27": {
+   "url": "https://item.rakuten.co.jp/book/18483223/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0232/9784533170232.jpg",
+   "me": 1213310,
+   "item": "21830017"
+  },
+  "キャリアデザインの教科書": {
+   "url": "https://item.rakuten.co.jp/book/17087167/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8913/9784863198913_1_3.jpg",
+   "me": 1213310,
+   "item": "20617479"
+  },
+  "コンセプトの教科書": {
+   "url": "https://item.rakuten.co.jp/book/17460708/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6340/9784478116340_1_2.jpg",
+   "me": 1213310,
+   "item": "20920355"
+  },
+  "シンプルだから悩まない！ ワンパターン献立": {
+   "url": "https://item.rakuten.co.jp/book/18345378/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8955/9784478118955_1_3.jpg",
+   "me": 1213310,
+   "item": "21706173"
+  },
+  "シン・ロジカルシンキング": {
+   "url": "https://item.rakuten.co.jp/book/17911629/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0722/9784799330722_1_2.jpg",
+   "me": 1213310,
+   "item": "21304581"
+  },
+  "シン報連相": {
+   "url": "https://item.rakuten.co.jp/book/17780120/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9571/9784295409571_1_3.jpg",
+   "me": 1213310,
+   "item": "21186677"
+  },
+  "パワーポイント最速仕事術": {
+   "url": "https://item.rakuten.co.jp/book/16230255/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8246/9784478108246.jpg",
+   "me": 1213310,
+   "item": "19936547"
+  },
+  "ビジュアル 生成AIで爆速！ChatGPT仕事術": {
+   "url": "https://item.rakuten.co.jp/book/18318495/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9316/9784296209316_1_38.jpg",
+   "me": 1213310,
+   "item": "21683861"
+  },
+  "ファクトチェックとは何か": {
+   "url": "https://item.rakuten.co.jp/book/15388849/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9826/9784002709826.jpg",
+   "me": 1213310,
+   "item": "19043522"
+  },
+  "ファクトチェック最前線": {
+   "url": "https://item.rakuten.co.jp/book/15917674/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1671/9784871541671.jpg",
+   "me": 1213310,
+   "item": "19618057"
+  },
+  "プレゼン資料のデザイン図鑑": {
+   "url": "https://item.rakuten.co.jp/book/15832001/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/5870/9784478105870.jpg",
+   "me": 1213310,
+   "item": "19529213"
+  },
+  "マンガで学ぶエクセル VBA・マクロ": {
+   "url": "https://item.rakuten.co.jp/book/15738474/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6799/9784839966799.jpg",
+   "me": 1213310,
+   "item": "19429674"
+  },
+  "マンガ＋図解で基礎がよくわかる 情報セキュリティの教科書": {
+   "url": "https://item.rakuten.co.jp/book/17886811/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2919/9784297142919_1_2.jpg",
+   "me": 1213310,
+   "item": "21279041"
+  },
+  "ミスやトラブルが激減する リーダーの報・連・相": {
+   "url": "https://item.rakuten.co.jp/book/17158611/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2236/9784756922236_1_4.jpg",
+   "me": 1213310,
+   "item": "20673148"
+  },
+  "メール文章力の基本": {
+   "url": "https://item.rakuten.co.jp/book/6469293/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7168/9784534047168.jpg",
+   "me": 1213310,
+   "item": "13652006"
+  },
+  "ロジカル・シンキング": {
+   "url": "https://item.rakuten.co.jp/book/1337223/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1129/9784492531129.jpg",
+   "me": 1213310,
+   "item": "10970613"
+  },
+  "ロジカル・シンキング練習帳": {
+   "url": "https://item.rakuten.co.jp/book/15498495/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3925/9784492533925_1_3.jpg",
+   "me": 1213310,
+   "item": "19152274"
+  },
+  "世界で一番やさしい会議の教科書": {
+   "url": "https://item.rakuten.co.jp/book/13438752/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1787/9784822271787.jpg",
+   "me": 1213310,
+   "item": "17653452"
+  },
+  "中学校の公民が1冊でしっかりわかる本": {
+   "url": "https://item.rakuten.co.jp/book/18184867/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1477/9784761231477_1_2.jpg",
+   "me": 1213310,
+   "item": "21567611"
+  },
+  "会社では教えてもらえない 上に行く人の 報連相のキホン": {
+   "url": "https://item.rakuten.co.jp/book/15230301/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6631/9784799106631.jpg",
+   "me": 1213310,
+   "item": "18870128"
+  },
+  "会話もメールも 英語は3語で伝わります": {
+   "url": "https://item.rakuten.co.jp/book/14460014/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9400/9784478069400.jpg",
+   "me": 1213310,
+   "item": "18196015"
+  },
+  "伝わるデザインの基本": {
+   "url": "https://item.rakuten.co.jp/book/16656457/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9850/9784297119850.jpg",
+   "me": 1213310,
+   "item": "20294266"
+  },
+  "例解学習国語辞典": {
+   "url": "https://item.rakuten.co.jp/book/17669064/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7129/9784095017129_1_14.jpg",
+   "me": 1213310,
+   "item": "21094506"
+  },
+  "入社1年目ビジネスマナーの教科書": {
+   "url": "https://item.rakuten.co.jp/book/17359170/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4936/9784833424936_1_5.jpg",
+   "me": 1213310,
+   "item": "20833694"
+  },
+  "勉強が面白くなる瞬間": {
+   "url": "https://item.rakuten.co.jp/book/17024554/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2977/9784478112977_1_2.jpg",
+   "me": 1213310,
+   "item": "20570525"
+  },
+  "基礎からわかる情報リテラシー": {
+   "url": "https://item.rakuten.co.jp/book/17615891/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7656/9784297137656_1_2.jpg",
+   "me": 1213310,
+   "item": "21049808"
+  },
+  "報告書・レポート・議事録が面白いほど書ける本": {
+   "url": "https://item.rakuten.co.jp/book/15058842/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0529/9784046020529_1_5.jpg",
+   "me": 1213310,
+   "item": "18678412"
+  },
+  "大人のための生物学の教科書（ブルーバックス）": {
+   "url": "https://item.rakuten.co.jp/book/17614580/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3655/9784065333655.jpg",
+   "me": 1213310,
+   "item": "21048822"
+  },
+  "大人の世界史 超学び直し": {
+   "url": "https://item.rakuten.co.jp/book/18053783/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4028/9784048114028_1_21.jpg",
+   "me": 1213310,
+   "item": "21442672"
+  },
+  "大人はとけない 謎ときクイズ366": {
+   "url": "https://item.rakuten.co.jp/book/17551930/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9429/9784074549429_1_2.jpg",
+   "me": 1213310,
+   "item": "20999935"
+  },
+  "小さな会社の〈人と組織を育てる〉業務マニュアルのつくり方": {
+   "url": "https://item.rakuten.co.jp/book/16391075/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7976/9784534057976_1_3.jpg",
+   "me": 1213310,
+   "item": "20071705"
+  },
+  "小学新国語辞典": {
+   "url": "https://item.rakuten.co.jp/book/16182767/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0168/9784895720168.jpg",
+   "me": 1213310,
+   "item": "19894991"
+  },
+  "小学校6年間の算数が1冊でしっかりわかる本": {
+   "url": "https://item.rakuten.co.jp/book/16146239/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4658/9784761274658.jpg",
+   "me": 1213310,
+   "item": "19859704"
+  },
+  "小学生はできるのに！ 大人は解けないクイズ": {
+   "url": "https://item.rakuten.co.jp/book/15750053/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2826/9784413112826.jpg",
+   "me": 1213310,
+   "item": "19441279"
+  },
+  "提案書・企画書の基本がしっかり身につく本": {
+   "url": "https://item.rakuten.co.jp/book/13138099/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0667/9784761270667.jpg",
+   "me": 1213310,
+   "item": "17331091"
+  },
+  "改訂第3版 Excel VBA 本格入門": {
+   "url": "https://item.rakuten.co.jp/book/18634090/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6541/9784297156541_1_31.jpg",
+   "me": 1213310,
+   "item": "21959550"
+  },
+  "敬語の使い方が面白いほど身につく本": {
+   "url": "https://item.rakuten.co.jp/book/14781284/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/9785/9784860639785.jpg",
+   "me": 1213310,
+   "item": "18456259"
+  },
+  "敬語サクッとノート": {
+   "url": "https://item.rakuten.co.jp/book/12178792/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1603/9784522431603_1_2.jpg",
+   "me": 1213310,
+   "item": "16278205"
+  },
+  "新しい文章力の教室": {
+   "url": "https://item.rakuten.co.jp/book/13325235/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8727/9784844338727_1_2.jpg",
+   "me": 1213310,
+   "item": "17529105"
+  },
+  "新レインボー小学国語辞典": {
+   "url": "https://item.rakuten.co.jp/book/17653511/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6672/9784053056672_1_4.jpg",
+   "me": 1213310,
+   "item": "21082014"
+  },
+  "晩ごはん食堂 おかわり！": {
+   "url": "https://item.rakuten.co.jp/book/17294337/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2451/9784847072451_1_2.jpg",
+   "me": 1213310,
+   "item": "20778902"
+  },
+  "晩ごはん食堂 週末まとめ買いから平日5日間のラクチン献立": {
+   "url": "https://item.rakuten.co.jp/book/16933419/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1249/9784847071249.jpg",
+   "me": 1213310,
+   "item": "20505447"
+  },
+  "暮らしで使える ChatGPT生活便利帳": {
+   "url": "https://item.rakuten.co.jp/book/18761743/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8221/9784866368221_1_5.jpg",
+   "me": 1213310,
+   "item": "22060887"
+  },
+  "最短で最大の成果を上げる AIアウトプットの全技法": {
+   "url": "https://item.rakuten.co.jp/book/18530537/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4588/9784776214588_1_4.jpg",
+   "me": 1213310,
+   "item": "21871059"
+  },
+  "生成AIで世界はこう変わる（SB新書）": {
+   "url": "https://item.rakuten.co.jp/book/17674330/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/2978/9784815622978_1_9.jpg",
+   "me": 1213310,
+   "item": "21099429"
+  },
+  "生成AI導入の教科書": {
+   "url": "https://item.rakuten.co.jp/book/17556796/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/3799/9784651203799_1_4.jpg",
+   "me": 1213310,
+   "item": "21003419"
+  },
+  "生成AI時代の「超」仕事術大全": {
+   "url": "https://item.rakuten.co.jp/book/17607474/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7514/9784492047514_1_4.jpg",
+   "me": 1213310,
+   "item": "21042792"
+  },
+  "生成AI最新丸投げ仕事術": {
+   "url": "https://item.rakuten.co.jp/book/18673940/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7479/9784801827479_1_3.jpg",
+   "me": 1213310,
+   "item": "21994445"
+  },
+  "生成AI最速仕事術": {
+   "url": "https://item.rakuten.co.jp/book/18239273/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8052/9784761278052_1_3.jpg",
+   "me": 1213310,
+   "item": "21613425"
+  },
+  "知識検定事典": {
+   "url": "https://item.rakuten.co.jp/book/18015864/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4000/9784469214000_1_22.jpg",
+   "me": 1213310,
+   "item": "21399594"
+  },
+  "科学的根拠に基づく最高の勉強法": {
+   "url": "https://item.rakuten.co.jp/book/17727844/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/7234/9784046067234_1_33.jpg",
+   "me": 1213310,
+   "item": "21143778"
+  },
+  "老後不安を解消して、未来へ投資する！": {
+   "url": "https://item.rakuten.co.jp/book/17558613/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4364/9784816374364_1_2.jpg",
+   "me": 1213310,
+   "item": "21004853"
+  },
+  "脳を鍛える「計算」60日": {
+   "url": "https://item.rakuten.co.jp/book/15729138/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8256/9784774328256.jpg",
+   "me": 1213310,
+   "item": "19423259"
+  },
+  "英文ビジネスEメール 実例・表現1200［改訂版］": {
+   "url": "https://item.rakuten.co.jp/book/13163165/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1606/9784862901606.jpg",
+   "me": 1213310,
+   "item": "17368924"
+  },
+  "解きながら楽しむ大人の数学": {
+   "url": "https://item.rakuten.co.jp/book/18197163/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8507/9784774338507.jpg",
+   "me": 1213310,
+   "item": "21580742"
+  },
+  "資料作成デザインアイデア図鑑": {
+   "url": "https://item.rakuten.co.jp/book/17753580/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/8704/9784295018704_1_4.jpg",
+   "me": 1213310,
+   "item": "21164508"
+  },
+  "資格試験に一発合格する人は、「これ」しかやらない": {
+   "url": "https://item.rakuten.co.jp/book/17005276/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/1747/9784569851747_1_2.jpg",
+   "me": 1213310,
+   "item": "20556449"
+  },
+  "関数ちゃんと学ぶエクセル仕事術": {
+   "url": "https://item.rakuten.co.jp/book/17405907/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/6175/9784295016175_1_3.jpg",
+   "me": 1213310,
+   "item": "20872793"
+  },
+  "頭がいい人の思考術 日本一やさしいロジカルシンキング": {
+   "url": "https://item.rakuten.co.jp/book/17533431/",
+   "img": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/0145/9784828310145_1_101.jpg",
+   "me": 1213310,
+   "item": "20984591"
+  }
  }
 }
