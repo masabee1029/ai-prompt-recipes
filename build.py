@@ -633,7 +633,8 @@ def build():
         # 導入文のあと（最初の見出しの前）に目次と短い誘導、まとめの前に全部入りの誘導
         k = art.find("<h2")
         if k > 0:
-            art = art[:k] + toc + picks_box(cat, SITECFG["picks_title_short"], compact=True, slug=a["slug"]) + art[k:]
+            # 2026-12-04 site-improve-daily: 冒頭の短い商品枠は、結論のあとの枠と同じ商品（著者の本・入門書・仕事術の本）の重複だったので外した。押す場所を記事の後半に絞る（site.json の top_picks: true で戻せる）
+            art = art[:k] + toc + (picks_box(cat, SITECFG["picks_title_short"], compact=True, slug=a["slug"]) if SITECFG.get("top_picks", False) else "") + art[k:]
         else:
             art = toc + art
         k = art.rfind('<h2 id="s%d">' % len(a["toc"])) if a["toc"] else -1
