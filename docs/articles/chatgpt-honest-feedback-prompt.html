@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,8 +241,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html" class="on">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c4092ed.html">基本</a> ＞ ChatGPT 忖度なし プロンプト｜本音の意見をもらう、コピペで使える4選</div><article><a class="tag" href="../category/c4092ed.html">基本</a><span class="date">2026-11-27</span><h1>ChatGPT 忖度なし プロンプト｜本音の意見をもらう、コピペで使える4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-honest-feedback-prompt.jpg" alt="AIで作成したイメージ画像：ChatGPT 忖度なし プロンプト｜本音の意見をもらう、コピペで使える4選"><div class="lead"><strong>この記事でわかること</strong>ChatGPTに忖度なしで本音の意見をもらうプロンプトを、コピペで使える形にまとめました。結論は「ほめ言葉から入らない条件」と「評価の基準」を先に渡すことです。会議資料・メール・企画案の見直しの例と、うまくいかないときの直し方もわかります。</div><p>ChatGPTに資料を見てもらったら、「とても良いですね」とほめられるだけで、直すところが見えなかった経験はありませんか。<br>結論は、<strong>「ほめ言葉から入らない」「評価の基準を先に渡す」「弱いところを先に挙げる」の3つを、プロンプトに書く</strong>ことです。この3つで、遠慮のない、役に立つ意見が返ってきやすくなります。</p>
 <p><strong>この記事でわかること：</strong> 忖度なしの意見をもらうプロンプト4つ、うまくいかないときの直し方、社外秘や個人情報を守る注意。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">ChatGPTがほめがちなのは、なぜ？</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">この方法が向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">ChatGPTがほめがちなのは、なぜ？</h2>
-<p>ChatGPTは、ふつうに質問すると、相手に寄り添った、やわらかい返事をしやすい傾向があります（執筆時点での一般的な印象で、答え方は設定やモデルによって変わります）。「この文章どうですか」と聞くと、「構成がわかりやすいですね」と、まず良いところが返ってくることが多いです。</p>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">ChatGPTがほめがちなのは、なぜ？</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">この方法が向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">ChatGPTがほめがちなのは、なぜ？</h2>
+<p>ChatGPTは、ふつうに質問すると、相手に寄り添った、やわらかい返事をしやすい傾向があります（執筆時点での一般的な印象で、答え方は設定やモデル（AIの種類）によって変わります）。「この文章どうですか」と聞くと、「構成がわかりやすいですね」と、まず良いところが返ってくることが多いです。</p>
 <p>これは、悪いことではありません。ただ、会議の前に資料を直したいときのように、<strong>弱いところを知りたい場面</strong>では、物足りなく感じます。そんなときは、聞き方の条件を変えると、返事の向きが変わります。</p>
 <figure class="fig"><img src="../img/fig/chatgpt-honest-feedback-prompt-1.png" alt="説明用の図：忖度なしの意見をもらうには、立場・基準・順番・直し方の4つを指定します。" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>忖度なしの意見をもらうには、立場・基準・順番・直し方の4つを指定します。</figcaption></figure>
 <h2 id="s2">先に決めておく3つのこと</h2>
@@ -240,6 +250,9 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <ul><li><strong>何を見てほしいか</strong>：資料・メール・企画案・自分の考え方、など</li><li><strong>誰が読むか</strong>：上司・取引先・社内のチーム、など</li><li><strong>何を基準に見てほしいか</strong>：わかりやすさ・説得力・抜け漏れ、など</li></ul>
 <p><strong>会社の決まり（情報の持ち出し・利用規程）を先に確かめ、社外秘、取引先の名前、具体的な金額、個人が特定できる情報は、ChatGPTに入れないでください。</strong> 見てもらうときは、名前や数字を【　】に置き換えた文章にします。</p>
 <h2 id="s3">そのまま使えるプロンプト｜4つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPTの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
+<p>4つ目は、指摘をもらった会話の続きで送ります。</p>
 <p>【　】の部分を、自分の内容に書き換えて使ってください。</p>
 <p><strong>1. 弱いところを先に挙げてもらう</strong></p>
 <div class="note">あなたは、遠慮なく意見を言う、経験豊富な【上司】の立場で、次の文章を見てください。<br>ほめ言葉から始めず、弱いところ・わかりにくいところを先に3つ挙げてください。<br>評価の基準は、【読む人が1回読んで内容を理解できるか】です。<br>最後に、良いところも1つだけ添えてください。<br>【ここに、見てほしい文章を貼る】</div>

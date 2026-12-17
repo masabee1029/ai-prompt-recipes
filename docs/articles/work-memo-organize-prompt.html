@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,7 +241,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ 仕事のメモ AI 整理 プロンプト｜会議後の走り書きから「やること」を取り出すコピペ4選</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-12-07</span><h1>仕事のメモ AI 整理 プロンプト｜会議後の走り書きから「やること」を取り出すコピペ4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/work-memo-organize-prompt.jpg" alt="AIで作成したイメージ画像：仕事のメモ AI 整理 プロンプト｜会議後の走り書きから「やること」を取り出すコピペ4選"><div class="lead"><strong>この記事でわかること</strong>会議後の走り書きメモを、ChatGPT・Claude・Geminiで整理するプロンプトを4つ紹介します。結論は「決定・やること・保留の3つに分けて頼み、抜けは自分で確かめる」こと。うまくいかないときの直し方、社外秘を入れない注意、向かない場面もまとめました。</div><p>会議が終わって席に戻ったら、手元に残ったのは、自分でも読みにくい走り書きだけ。そんな経験はありませんか？<br>結論からいうと、走り書きのメモは、<strong>「決定したこと」「やること（担当・期限）」「保留・確認が必要なこと」の3つに分けて整理して、と頼む</strong>のがいちばん早い方法です。コピーして使えるプロンプトを4つ紹介します。</p>
 <p><strong>この記事でわかること：</strong> 走り書きの整理の頼み方、コピペ用プロンプト4つ、うまくいかないときの直し方、社外秘を入れない注意、向かない場面。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">走り書きは「3つの箱」に分けると整理しやすい</a></li><li><a href="#s2">貼る前に、社外秘を伏せる</a></li><li><a href="#s3">整理の流れは3ステップ</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">走り書きは「3つの箱」に分けると整理しやすい</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">走り書きは「3つの箱」に分けると整理しやすい</a></li><li><a href="#s2">貼る前に、社外秘を伏せる</a></li><li><a href="#s3">整理の流れは3ステップ</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd></dl></div><h2 id="s1">走り書きは「3つの箱」に分けると整理しやすい</h2>
 <p>会議メモが読みにくいのは、決まったこと、これからやること、まだ決まっていないことが、1つの流れに混ざっているからです。AIに整理を頼むときは、最初に「箱」を渡します。</p>
 <div class="tbl"><table><tr><th>箱</th><th>入れるもの</th><th>例</th></tr><tr><td>決定</td><td>会議で決まったこと</td><td>来週から報告の形式を統一する</td></tr><tr><td>やること</td><td>担当・期限つきの作業</td><td>【担当A】が【金曜まで】に資料を直す</td></tr><tr><td>保留・確認</td><td>決まらなかったこと、聞き直すこと</td><td>予算の扱いは【次回】に持ち越し</td></tr></table></div>
 <p>箱を決めておくと、AIの出力が毎回同じ形になり、あとで見返しやすくなります。会議全体の記録（議事録）を作りたい場合は、<a href="meeting-minutes-prompt.html">会議の議事録をAIで作るプロンプト</a>も合わせてどうぞ。</p>
@@ -241,6 +251,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <h2 id="s3">整理の流れは3ステップ</h2>
 <figure class="fig"><img src="../img/fig/work-memo-organize-prompt-1.png" alt="説明用の図：走り書きを、貼る、分けて頼む、確かめる、の3ステップで整理する流れの図" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>走り書きを、貼る、分けて頼む、確かめる、の3ステップで整理する流れの図</figcaption></figure>
 <h2 id="s4">そのまま使えるプロンプト｜4つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>お使いのAI（会社で使うときは、会社が使ってよいと決めているAI）の入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>【　】の中を、あなたのメモに置き換えてください。</p>
 <p><strong>1. 走り書きを、3つの箱に分ける</strong></p>
 <div class="note">次の会議メモを、「決定」「やること」「保留・確認」の3つに分けて整理してください。<br>「やること」は、担当と期限が分かるように表にしてください。担当や期限が書かれていない所は【不明】と書いてください。<br>メモに書かれていないことは足さないでください。<br>【ここに会議メモを貼る】</div>

@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,11 +241,13 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html" class="on">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/cee1225.html">暮らし</a> ＞ ChatGPT 暇つぶし プロンプト｜通勤10分で頭を使う、コピペで始める5つの遊び方</div><article><a class="tag" href="../category/cee1225.html">暮らし</a><span class="date">2026-11-18</span><h1>ChatGPT 暇つぶし プロンプト｜通勤10分で頭を使う、コピペで始める5つの遊び方</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-commute-time-killer-prompt.jpg" alt="AIで作成したイメージ画像：ChatGPT 暇つぶし プロンプト｜通勤10分で頭を使う、コピペで始める5つの遊び方"><div class="lead"><strong>この記事でわかること</strong>ChatGPTの暇つぶしプロンプトを、通勤の10分で使える形にまとめました。結論は「問題を1問ずつ出してもらい、答えてから正解を見る」こと。クイズ・言葉遊び・「もしも」の想像など5つのコピペ用プロンプトと、うまくいかないときの直し方、向かない場面も紹介します。</div><p>電車やバスで、スマホを開いたものの、何を見るでもなく10分が過ぎてしまったことはありませんか。<br>ChatGPTの暇つぶしのプロンプトで大切なのは、<strong>「1問ずつ出してもらい、自分が答えてから正解を見る」という順番にする</strong>ことです。流れてくる情報を眺めるだけの10分が、頭を軽く動かす10分に変わります。この記事では、コピペでそのまま使えるプロンプトを5つ紹介します。</p>
 <p><strong>この記事でわかること</strong>：通勤の10分で遊べるプロンプト5つ、続けるためのコツ、うまくいかないときの直し方。結論は、<strong>1回に1問だけにして、答える前に正解を見せないこと</strong>です。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">暇つぶしにChatGPTが向いている理由</a></li><li><a href="#s2">そのまま使えるプロンプト｜5つ</a></li><li><a href="#s3">続けるためのコツ｜遊びの時間を決める</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない人・注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">暇つぶしにChatGPTが向いている理由</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">暇つぶしにChatGPTが向いている理由</a></li><li><a href="#s2">そのまま使えるプロンプト｜5つ</a></li><li><a href="#s3">続けるためのコツ｜遊びの時間を決める</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない人・注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd></dl></div><h2 id="s1">暇つぶしにChatGPTが向いている理由</h2>
 <p>ChatGPTは、相手の答えを受けて、次の問題を考える会話が得意です。本やアプリの問題集と違い、<strong>自分の興味や好みに合わせて、問題をその場で作り替えてもらえます</strong>。</p>
 <p>ただし、頼み方が雑だと、長い説明が一度に返ってきて、読むだけで10分が終わります。次の3つを、毎回の頼み方に入れておくと、遊びやすくなります。</p>
 <ul><li>1回に出す問題は1つだけ</li><li>私が答えるまで、正解や説明は書かない</li><li>返事は短く（3行以内など）</li></ul>
 <h2 id="s2">そのまま使えるプロンプト｜5つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPTの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>【　】の部分を、自分の好みに書き換えて使ってください。</p>
 <p><strong>1. 三択クイズを1問ずつ出してもらう</strong></p>
 <div class="note">【歴史・食べ物・身近な科学】から1つずつ順番に、三択クイズを出してください。<br>1回に出す問題は1つだけです。私が答えるまで、正解は書かないでください。<br>私が答えたら、正解と、一言の豆知識を2行以内で教えてください。<br>確かでないことは、「確かではありません」と書いてください。</div>

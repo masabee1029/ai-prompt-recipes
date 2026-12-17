@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,11 +240,13 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html" class="on">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c7b6871.html">学習</a> ＞ 苦手な分野をAIで学ぶための質問プロンプト｜わかるまで聞ける勉強法</div><article><a class="tag" href="../category/c7b6871.html">学習</a><span class="date">2026-10-13</span><h1>苦手な分野をAIで学ぶための質問プロンプト｜わかるまで聞ける勉強法</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/learn-weak-subject-prompt.jpg" alt="AIで作成したイメージ画像：苦手な分野をAIで学ぶための質問プロンプト｜わかるまで聞ける勉強法"><div class="lead"><strong>この記事でわかること</strong>苦手な分野をAIに質問しながら学ぶためのプロンプトを紹介します。今の理解度に合わせた説明の頼み方、たとえ話や確認クイズの使い方、うまくいかないときの直し方まで、大人の学び直しにも役立つ例文をまとめました。</div><p>苦手な分野を学び直そうとしても、入門書の最初の数ページでつまずいてしまうことがあります。<br>AIなら、分からないところを何度でも、自分のペースで質問できます。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、苦手な分野を学ぶための質問のしかたとプロンプトを紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIを「質問しやすい先生」として使う</a></li><li><a href="#s2">そのまま使える基本の学習プロンプト</a></li><li><a href="#s3">理解を深めるための質問のしかた</a></li><li><a href="#s4">学習を続けるための工夫</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">AIを「質問しやすい先生」として使う</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIを「質問しやすい先生」として使う</a></li><li><a href="#s2">そのまま使える基本の学習プロンプト</a></li><li><a href="#s3">理解を深めるための質問のしかた</a></li><li><a href="#s4">学習を続けるための工夫</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd></dl></div><h2 id="s1">AIを「質問しやすい先生」として使う</h2>
 <p>苦手な分野を学ぶときに難しいのは、「どこが分からないのかが分からない」状態になりやすいことです。本や講座は決まった順番で進むため、前提となる知識が抜けていると、そこから先がすべて分からなくなってしまいます。</p>
 <p>AIは、こちらの理解度に合わせて説明のレベルを変えたり、同じ内容を別の言い方で説明し直したりできます。「こんなことを聞いたら恥ずかしい」と感じるような基本的な質問も気軽にできるのが利点です。</p>
 <p>ただし、AIの説明には誤りが含まれることがあります。特に専門的な内容や最新の情報については、教科書や公式の資料など、信頼できる情報源で確認する習慣をつけておきましょう。</p>
 <h2 id="s2">そのまま使える基本の学習プロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>まずは、自分の状況を伝えて説明してもらう基本形です。【　】を書き換えて使ってください。</p>
 <div class="note">あなたは初心者に教えるのが上手な家庭教師です。私は【学びたい分野：例 統計】が苦手で、これから基礎を学び直したいと思っています。<br>今の私の理解度：【例：平均は分かるが、標準偏差になると分からなくなる】<br>学ぶ目的：【例：仕事でデータを読む必要がある】<br>次のルールで教えてください。<br>1. 専門用語を使うときは、必ず日常の言葉で説明を添える<br>2. 一度に説明するのは1つのテーマだけにする<br>3. 説明のあとに、理解を確かめる簡単な質問を1つ出す<br>4. 私が間違えたら、どこでつまずいたのかを一緒に考える<br>まずは、最初に学ぶべきテーマの順番を提案してください。</div>
 <p>最初に「学ぶ順番」を提案してもらうことで、全体の見取り図ができます。そのうえで1テーマずつ進めると、つまずいた場所が分かりやすくなります。</p>

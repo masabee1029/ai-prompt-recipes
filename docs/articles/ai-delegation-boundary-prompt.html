@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,13 +240,15 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html" class="on">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c4092ed.html">基本</a> ＞ AIに仕事を任せるプロンプト｜どこまで任せるかの線引きを「下書き・確認・判断」の3段階で決める</div><article><a class="tag" href="../category/c4092ed.html">基本</a><span class="date">2026-11-04</span><h1>AIに仕事を任せるプロンプト｜どこまで任せるかの線引きを「下書き・確認・判断」の3段階で決める</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/ai-delegation-boundary-prompt.jpg" alt="AIで作成したイメージ画像：AIに仕事を任せるプロンプト｜どこまで任せるかの線引きを「下書き・確認・判断」の3段階で決める"><div class="lead"><strong>この記事でわかること</strong>AIに仕事を任せるプロンプトを、どこまで任せるかの線引きと一緒に紹介します。結論は「下書きはAIに任せる・確認はAIと分ける・判断はあなたが持つ」の3段階で分けること。仕事を3段階に仕分けるプロンプト、任せ方の型、うまくいかないときの直し方、社外秘を入れない線引きまで、会社の資料・メール・工程表の例でまとめました。</div><p>AIに仕事を任せてみたいけれど、「どこまで任せていいのか」で手が止まっていませんか。<br>AIに仕事を任せるプロンプトは、<strong>仕事を「下書き」「確認」「判断」の3段階に分けて、下書きはAIに任せる・確認はAIと分ける・判断はあなたが持つ</strong>と決めてから頼むのが、いちばん安心で手早いやり方です。<br>この記事では、あなたの仕事を3段階に仕分けるプロンプトと、段階ごとの任せ方の型を、会社の資料・メール・工程表の例でコピーして使える形で紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIに仕事を任せる線引き｜「下書き・確認・判断」の3段階</a></li><li><a href="#s2">型1｜仕事を3段階に仕分けるプロンプト</a></li><li><a href="#s3">型2｜下書きを任せるプロンプト（判断の部分は空けておく）</a></li><li><a href="#s4">型3｜確認をAIと分けるプロンプト（洗い出しだけ頼む）</a></li><li><a href="#s5">判断をAIに渡さない頼み方｜「材料だけ並べて」と言う</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">会社で使うときの注意点｜向かない使い方</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">AIに仕事を任せる線引き｜「下書き・確認・判断」の3段階</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIに仕事を任せる線引き｜「下書き・確認・判断」の3段階</a></li><li><a href="#s2">型1｜仕事を3段階に仕分けるプロンプト</a></li><li><a href="#s3">型2｜下書きを任せるプロンプト（判断の部分は空けておく）</a></li><li><a href="#s4">型3｜確認をAIと分けるプロンプト（洗い出しだけ頼む）</a></li><li><a href="#s5">判断をAIに渡さない頼み方｜「材料だけ並べて」と言う</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">会社で使うときの注意点｜向かない使い方</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>生成AI</dt><dd>文章や画像などを、頼んだ内容に合わせて作るAI</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd></dl></div><h2 id="s1">AIに仕事を任せる線引き｜「下書き・確認・判断」の3段階</h2>
 <p>AIに任せるかどうかで迷うのは、仕事を「全部任せる」か「全部自分でやる」かの二択で考えてしまうからです。1つの仕事を細かく分けると、任せてよい部分は思ったより多く見つかります。</p>
 <p>私も最初は、メール1通を丸ごとAIに書かせるか、自分で一から書くかで迷い、結局いつもどおり自分で書いてしまう、というつまずきをしがちでした。これはよくあるつまずきで、仕事を3つに分けるだけで迷いが小さくなります。</p>
 <div class="tbl"><table><tr><th>段階</th><th>中身</th><th>AIとの分け方</th><th>例（生産管理・品質・営業支援の仕事）</th></tr><tr><td>下書き</td><td>形を作る・並べ替える・言い換える</td><td><strong>AIに任せる</strong></td><td>メールの文面、報告メモの並べ替え、会議の議題案</td></tr><tr><td>確認</td><td>抜け・矛盾・言い回しを点検する</td><td><strong>AIと分ける</strong>（AIが洗い出し、あなたが確かめる）</td><td>工程表の日付の矛盾探し、資料の誤字や抜け</td></tr><tr><td>判断</td><td>決める・約束する・責任を持つ</td><td><strong>あなたが持つ</strong></td><td>納期の回答、不良品の出荷可否、取引先への値段の約束</td></tr></table></div>
 <p>表で見ると、「判断」だけは人が持ち、その手前の「下書き」と「確認」はAIに手伝ってもらえることが分かります。あなたの毎日の仕事は、どの段階がいちばん多いでしょうか。</p>
 <figure class="fig"><img src="../img/fig/ai-delegation-boundary-prompt-1.png" alt="説明用の図：下書きと確認はAIに手伝ってもらい、判断だけは人が持ちます" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>下書きと確認はAIに手伝ってもらい、判断だけは人が持ちます</figcaption></figure>
 <h2 id="s2">型1｜仕事を3段階に仕分けるプロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>お使いのAI（会社で使うときは、会社が認めたAI）の入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>まずは、今日の仕事をAIと一緒に仕分けるところから始めます。やることリストを、そのまま貼りつけるだけで使えます。</p>
 <div class="note">次の仕事のリストを、「下書き」「確認」「判断」の3つに仕分けてください。<br>私の仕事：【例：印刷会社の生産管理。工程表づくり、営業との納期調整、品質の報告】<br>今日のやることリスト：【例：A社への納期回答メール、来週の工程表の見直し、品質会議の議事録、新人への引き継ぎメモ、B社の見積もりの金額決め】<br>条件：<br>・「下書き」は文章や表の形を作る作業、「確認」は抜けや矛盾を探す作業、「判断」は決める・約束する作業とします<br>・1つの仕事に複数の段階が入るときは、段階ごとに分けて書いてください<br>・表にして、「AIに頼めること」「私が自分でやること」の列を付けてください<br>・最後に、AIに頼むと時間が浮きそうな作業を3つ挙げてください</div>
 <p>ポイントは「1つの仕事に複数の段階が入るときは分けて」の一文です。たとえば「A社への納期回答メール」は、文面づくり（下書き）はAIに任せられますが、何日に出せるか（判断）はあなたが決める仕事です。仕分けてもらうと、1通のメールの中にも任せられる部分があると分かります。</p>

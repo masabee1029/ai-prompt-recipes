@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -232,8 +242,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ Copilot マニュアル作成 プロンプト｜Wordで作業メモから手順書の下書きを出すコピペ4選</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-12-04</span><h1>Copilot マニュアル作成 プロンプト｜Wordで作業メモから手順書の下書きを出すコピペ4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/copilot-manual-creation-prompt.jpg" alt="AIで作成したイメージ画像：Copilot マニュアル作成 プロンプト｜Wordで作業メモから手順書の下書きを出すコピペ4選"><div class="lead"><strong>この記事でわかること</strong>Copilotでマニュアルを作るプロンプトを、Wordですぐ使える形で4つ紹介します。結論は「作業メモを渡して、3行で下書きを頼み、新人の目で確かめる」こと。「/」で資料を指定する方法、うまくいかないときの直し方、社外秘を入れない注意、向かない場面まで、2026年12月4日に公式ヘルプで確かめました。</div><p>会社のPCにCopilot、入りましたよね。「この作業のマニュアルを作っておいて」と頼まれて、白紙のWordを前に手が止まったことはありませんか。<br>Copilotでマニュアルを作るなら、<strong>作業メモを渡して「誰が読むか・どんな順番か」の3行で下書きを頼み、できた手順を新人の目で確かめる</strong>のがいちばん早い方法です。Wordの白紙から、手順書のたたき台を出せます。</p>
 <p><strong>確認日：2026年12月4日</strong>（Wordの操作は、Microsoftの公式ヘルプで確認。画面や名前は変わることがあり、ライセンスや会社の管理者の設定で使えない場合もあります）</p>
 <p><strong>この記事でわかること：</strong> Wordでの下書きの頼み方、コピペ用プロンプト4つ、うまくいかないときの直し方、社外秘を入れないための注意、向かない場面。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">Copilotがマニュアル作りでしてくれること</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">Wordでの頼み方｜流れは3つ</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">Copilotがマニュアル作りでしてくれること</h2>
-<p>公式ヘルプによると、WordのCopilotは、簡単な依頼、詳しいプロンプト、アウトライン、メモ、参照ファイルから、最初の下書きを作れます。また、テンプレートや既存のドキュメントから始めて、書式や構造を保ったまま、新しい内容を下書きすることもできます。</p>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">Copilotがマニュアル作りでしてくれること</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">Wordでの頼み方｜流れは3つ</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>たたき台</dt><dd>あとで直す前提で作る、最初の案のこと</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>ライセンス</dt><dd>ソフトやサービスを使うための契約や権利のこと</dd></dl></div><h2 id="s1">Copilotがマニュアル作りでしてくれること</h2>
+<p>公式ヘルプによると、WordのCopilotは、簡単な依頼、詳しいプロンプト、アウトライン（見出しだけの骨組み）、メモ、参照ファイルから、最初の下書きを作れます。また、テンプレートや既存のドキュメントから始めて、書式や構造を保ったまま、新しい内容を下書きすることもできます。</p>
 <p>マニュアル作りで助かるのは、次の3つです。</p>
 <div class="tbl"><table><tr><th>場面</th><th>Copilotにできること</th></tr><tr><td>白紙から始めるとき</td><td>メモや箇条書きから、手順書のたたき台を作る</td></tr><tr><td>すでに古い手順書があるとき</td><td>既存のドキュメントを元に、同じ形で新しい内容を下書きする</td></tr><tr><td>文章が長くなったとき</td><td>選んだ文章を、短く・やさしく書き換える</td></tr></table></div>
 <p>ただし、公式ヘルプにも、事実・数字・名前・ポリシーなどは、必ず確認するよう書かれています。Copilotは「下書き」を作る道具で、中身の正しさを決めるのはあなたです。</p>
@@ -244,9 +254,10 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <h2 id="s3">Wordでの頼み方｜流れは3つ</h2>
 <figure class="fig"><img src="../img/fig/copilot-manual-creation-prompt-1.png" alt="説明用の図：Copilotでマニュアルを作る流れを、準備・頼む・確かめるの3つに分けた図" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>Copilotでマニュアルを作る流れを、準備・頼む・確かめるの3つに分けた図</figcaption></figure>
 <p>公式ヘルプで確かめた、下書きの頼み方は次のとおりです。</p>
-<ol><li>白紙のWord文書を開き、新しい内容を入れたい場所にカーソルを置きます</li><li>右下のCopilotを開き、作りたい内容を書きます。トピック、読む人、トーン、形式、長さを入れると伝わりやすくなります</li><li>特定の資料を使いたいときは「/」を入力して、ファイルを選びます</li><li>「生成」を選び、できた下書きを確認します。続けて指示を出せば、残す・捨てる・作り直す・磨くができます</li></ol>
+<ol><li>白紙のWord文書を開き、新しい内容を入れたい場所にカーソルを置きます</li><li>右下のCopilotを開き、作りたい内容を書きます。トピック（題材）、読む人、トーン（文章の調子）、形式、長さを入れると伝わりやすくなります</li><li>特定の資料を使いたいときは「/」を入力して、ファイルを選びます</li><li>「生成」を選び、できた下書きを確認します。続けて指示を出せば、残す・捨てる・作り直す・磨くができます</li></ol>
 <p>「Copilot」の場所や名前は、お使いのWordのバージョンで少し違うことがあります。見つからないときは、会社の情報システム担当に聞いてみるのが近道です。</p>
 <h2 id="s4">そのまま使えるプロンプト｜4つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、上の「Wordでの頼み方」の手順2で開いたCopilotに、コピーして貼って使います。</p>
 <p>【　】の中を、あなたの作業に置き換えてください。</p>
 <p><strong>1. 作業メモから、手順書のたたき台を作る</strong></p>
 <div class="note">次の作業メモを元に、【月末の在庫集計】のマニュアルを作ってください。<br>読む人：【入社1年目の人】<br>形式：「準備」「作業」「確認」の3つの見出しと、番号つきの手順<br>条件：メモに書かれていないことは足さないでください。足りない所は【確認が必要】と書いてください。<br>【ここに作業メモを貼る】</div>

@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,7 +241,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ NotebookLM マニュアル作成 プロンプト｜手元のメモや資料から手順書の下書きを作るコピペ4選</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-12-02</span><h1>NotebookLM マニュアル作成 プロンプト｜手元のメモや資料から手順書の下書きを作るコピペ4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/notebooklm-manual-creation-prompt.jpg" alt="AIで作成したイメージ画像：NotebookLM マニュアル作成 プロンプト｜手元のメモや資料から手順書の下書きを作るコピペ4選"><div class="lead"><strong>この記事でわかること</strong>NotebookLMでマニュアルを作るプロンプトを、コピペで使える形にまとめました。結論は「手順を書き起こすのではなく、手元のメモや資料を入れて、そこから下書きを作ってもらう」こと。うまくいかないときの直し方、社外秘の注意、向かない場面も紹介します。</div><p>「引き継ぎ用にマニュアルを作って」と頼まれたけれど、手元には古いメモや過去のメールしかない、という場面はありませんか。<br>NotebookLMでマニュアルを作るときは、<strong>手順をゼロから書かず、手元のメモや資料を「ソース」として入れ、そこから下書きを作ってもらう</strong>のが近道です。この記事では、コピペで使えるプロンプトを4つ紹介します。</p>
 <p><strong>この記事でわかること：</strong> NotebookLMでマニュアルの下書きを作るプロンプト4つ、うまくいかないときの直し方、社外秘を守るための注意。結論は、<strong>「資料を入れる → 手順を拾ってもらう → 抜けを質問してもらう → 手順書に整える」の順にする</strong>ことです。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">資料があるなら、NotebookLMが向いている理由</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">NotebookLMに資料を入れる手順</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">仕上げに、人の目で確かめる</a></li><li><a href="#s7">うまくいかないときの直し方</a></li><li><a href="#s8">向かない人・注意点</a></li><li><a href="#s9">まとめ</a></li></ol></div><h2 id="s1">資料があるなら、NotebookLMが向いている理由</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">資料があるなら、NotebookLMが向いている理由</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">NotebookLMに資料を入れる手順</a></li><li><a href="#s4">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s5">仕事の場面での使い方の例</a></li><li><a href="#s6">仕上げに、人の目で確かめる</a></li><li><a href="#s7">うまくいかないときの直し方</a></li><li><a href="#s8">向かない人・注意点</a></li><li><a href="#s9">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>生成AI</dt><dd>文章や画像などを、頼んだ内容に合わせて作るAI</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>NotebookLM</dt><dd>入れた資料をもとに答える、Google社のAIサービス</dd><dt>チャット</dt><dd>短い文を送り合ってやりとりする画面や、その会話</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">資料があるなら、NotebookLMが向いている理由</h2>
 <p>NotebookLMは、入れた資料（ソース）の内容にもとづいて答える仕組みの、Googleのサービスです。ChatGPTのように、頭の中から手順を引き出してもらうのではなく、<strong>手元にある資料から拾ってもらう</strong>使い方が得意です（執筆時点での一般的な説明で、機能は更新されます）。</p>
 <ul><li>過去の作業メモ、メール、議事録、既存の手順書の古い版などを、そのまま入れられます</li><li>答えには、どの資料のどこから拾ったかが分かる形で出るので、確かめやすくなります</li><li>作った下書きは、Googleドキュメントに書き出して、手直しに進めます</li></ul>
 <p>なお、公式ヘルプでは、2026年12月2日の時点で、サービスの名前が「Gemini Notebook」と書かれている箇所があります。名前や画面は変わることがあるので、公式ヘルプで確かめてください。</p>

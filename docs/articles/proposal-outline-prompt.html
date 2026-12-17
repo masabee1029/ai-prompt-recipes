@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,13 +240,15 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ 企画書の骨組みをAIと作るプロンプト｜白紙から構成案までの進め方</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-10-13</span><h1>企画書の骨組みをAIと作るプロンプト｜白紙から構成案までの進め方</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/proposal-outline-prompt.jpg" alt="AIで作成したイメージ画像：企画書の骨組みをAIと作るプロンプト｜白紙から構成案までの進め方"><div class="lead"><strong>この記事でわかること</strong>企画書を書き始める前の「骨組み」づくりをAIに手伝ってもらうプロンプトを紹介します。目的や読み手を整理する質問から構成案、弱点の洗い出しまで、段階ごとに使える例文と、うまくいかないときの直し方をまとめました。</div><p>企画書を作ろうとしても、白紙の画面を前に手が止まってしまうことはよくあります。<br>そんなときは、いきなり完成品を作らせるのではなく、AIと一緒に「骨組み」から考えるのがおすすめです。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、企画書の構成づくりのためのプロンプトを段階ごとに紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">企画書づくりでAIが役立つ場面</a></li><li><a href="#s2">ステップ1：AIに質問してもらって考えを整理する</a></li><li><a href="#s3">ステップ2：構成案を作ってもらう</a></li><li><a href="#s4">ステップ3：弱点と想定質問を洗い出す</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">企画書づくりでAIが役立つ場面</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">企画書づくりでAIが役立つ場面</a></li><li><a href="#s2">ステップ1：AIに質問してもらって考えを整理する</a></li><li><a href="#s3">ステップ2：構成案を作ってもらう</a></li><li><a href="#s4">ステップ3：弱点と想定質問を洗い出す</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>機密情報</dt><dd>外にもらしてはいけない、大事な情報のこと</dd></dl></div><h2 id="s1">企画書づくりでAIが役立つ場面</h2>
 <p>企画書の中身、つまりアイデアの核や現場の事情、社内の判断材料は、あなたにしか分からない部分です。一方でAIは、考えを整理するための質問を投げかけたり、一般的な構成の型を提案したり、抜けている観点を指摘したりするのが得意です。</p>
 <p>そこでこの記事では、次の3段階でAIを使う方法を紹介します。</p>
 <ol><li>AIに質問してもらい、企画の目的や読み手を整理する</li><li>整理した内容をもとに、見出しレベルの構成案を作る</li><li>構成案の弱点や、想定される質問を洗い出す</li></ol>
 <p>この順番で進めると、AIに丸投げした場合に比べて、自分の考えが反映された企画書になりやすくなります。</p>
 <figure class="fig"><img src="../img/fig/proposal-outline-prompt-1.png" alt="説明用の図：質問→構成案→弱点の洗い出し、の3段階でAIを使います" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>質問→構成案→弱点の洗い出し、の3段階でAIを使います</figcaption></figure>
 <h2 id="s2">ステップ1：AIに質問してもらって考えを整理する</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>最初は、AIに「聞き役」になってもらいます。自分の頭の中にあるぼんやりとしたアイデアを、質問に答える形で言葉にしていきます。</p>
 <div class="note">あなたは企画書づくりを手伝う編集者です。私はこれから【企画の大まかなテーマ】について企画書を作ろうとしています。<br>企画書の骨組みを作るために必要な情報を、私に質問してください。<br>条件：質問は一度に3つまで／目的・読み手・課題・解決策・必要なリソース・スケジュールの観点を順にカバーする／私の答えが曖昧なら掘り下げて聞き返す<br>必要な情報がそろったら「整理が終わりました」と伝え、内容を箇条書きでまとめてください。</div>
 <p>一度にたくさん質問されると答えるのが大変なので、「一度に3つまで」と制限しておくのがコツです。会話を何往復かするうちに、企画の目的や読み手が自然と整理されていきます。</p>

@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,12 +240,14 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html" class="on">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c7b6871.html">学習</a> ＞ 資格試験の勉強計画を立てるプロンプト｜試験日から逆算して、今週やることまで決まる</div><article><a class="tag" href="../category/c7b6871.html">学習</a><span class="date">2026-10-21</span><h1>資格試験の勉強計画を立てるプロンプト｜試験日から逆算して、今週やることまで決まる</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/exam-study-plan-prompt.jpg" alt="AIで作成したイメージ画像：資格試験の勉強計画を立てるプロンプト｜試験日から逆算して、今週やることまで決まる"><div class="lead"><strong>この記事でわかること</strong>ChatGPT・Claude・GeminiなどのAIと一緒に、資格試験の勉強計画を立てるプロンプトを紹介します。試験日・使える時間・今の実力を渡して週ごとの計画を作る型、計画が崩れたときの立て直し方、模試の結果から弱点を直す頼み方、うまくいかないときの直し方まで、コピーして使える形でまとめました。</div><p>資格試験を受けると決めたものの、「何から、どのくらいやればいいのか」が決まらず、参考書を開いたまま日が過ぎてしまったことはありませんか。<br>勉強の計画は、試験日と使える時間と今の実力の3つがそろえば、AIが週ごとの表に整えてくれます。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、資格試験の勉強計画を立てるプロンプトを紹介します。【　】の部分を書き換えれば、そのままコピーして使えます。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">計画づくりをAIに手伝ってもらうよいところ</a></li><li><a href="#s2">まずはこれだけ：基本の勉強計画プロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">計画づくりをAIに手伝ってもらうよいところ</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">計画づくりをAIに手伝ってもらうよいところ</a></li><li><a href="#s2">まずはこれだけ：基本の勉強計画プロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd><dt>たたき台</dt><dd>あとで直す前提で作る、最初の案のこと</dd></dl></div><h2 id="s1">計画づくりをAIに手伝ってもらうよいところ</h2>
 <p>勉強の計画で難しいのは、「全体の量」と「毎日できる量」のつり合いを自分で取ることです。意気込んで詰め込みすぎると、1週間目で崩れてしまいがちです。</p>
 <p>AIに手伝ってもらうと、次のような点が楽になります。</p>
 <ul><li>試験日までの週数と、使える時間から、1週間あたりの量を割り出してもらえる</li><li>参考書の目次を渡すと、どの章をいつやるかを順番に並べてもらえる</li><li>予定が崩れたときに、残りの日数で組み直してもらえる</li><li>模試や問題集の結果を渡すと、弱い分野に時間を寄せた計画に直してもらえる</li></ul>
 <p>AIが作る計画は、たたき台です。試験の出題範囲や配点は年度ごとに変わることがあるので、公式の試験案内で確かめた内容を渡すと、計画の精度が上がります。</p>
 <h2 id="s2">まずはこれだけ：基本の勉強計画プロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>最初の1回は、この型を送るだけで大丈夫です。分からない所は空欄のままでも、AIが質問してくれます。</p>
 <div class="note">資格試験の勉強計画を一緒に立ててください。<br>試験名：【例：日商簿記3級】<br>試験日：【例：2027年2月の最終日曜】<br>今日の日付：【例：2026年10月21日】<br>平日に使える時間：【例：1日45分】<br>休日に使える時間：【例：1日2時間】<br>今の実力：【例：まったくの初学者／参考書を1周だけ読んだ／過去問で6割】<br>使う教材：【例：テキスト1冊（全12章）、問題集1冊、過去問3回分】<br>計画は週ごとの表にして、「その週にやる章」「問題を解く日」「復習の日」の3つの列で作ってください。<br>最後の2週間は新しいことを増やさず、過去問と復習だけにしてください。<br>私が渡していない教材や試験の情報は書き足さず、足りないことがあれば最後に質問してください。</div>
 <p>最後の一文が大事です。AIは、ありそうな出題範囲や「合格に必要な時間」を、根拠なく書き足してしまうことがあります。あなたが渡した情報だけで組み立ててもらい、試験の仕様は公式の案内で確かめてください。</p>

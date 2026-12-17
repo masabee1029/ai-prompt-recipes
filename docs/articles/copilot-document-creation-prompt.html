@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,7 +240,10 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ Copilotで資料作成するプロンプト例｜「目的・読む人・骨組み」の3行で、会議資料のたたき台が出る</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-10-26</span><h1>Copilotで資料作成するプロンプト例｜「目的・読む人・骨組み」の3行で、会議資料のたたき台が出る</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/copilot-document-creation-prompt.jpg" alt="AIで作成したイメージ画像：Copilotで資料作成するプロンプト例｜「目的・読む人・骨組み」の3行で、会議資料のたたき台が出る"><div class="lead"><strong>この記事でわかること</strong>Copilotで資料作成するプロンプト例を、会社の会議資料・工程の説明・営業向けの説明資料でそのまま使える形で紹介します。結論は「目的・読む人・骨組み」の3行を渡すこと。Copilot Chat・Word・PowerPointの3つの入口の違い、場面別のプロンプト例、うまくいかないときの直し方、社外秘を入れない線引きまでまとめました。</div><p>会社のPCにCopilot、入りましたよね。メールは頼んでみたけれど、「資料作成はどう頼めばいいのか」で手が止まっている人も多いのではないでしょうか。<br>Copilotで資料作成するプロンプト例は、「何のための資料か・誰が読むか・どんな骨組みにするか」の3行を書くだけで十分です。たとえば「来週の生産会議で、先月の不良の原因と対策を課長に報告する資料。構成は、結論・数字・原因・対策・お願いの5枚」と書けば、たたき台が出てきます。<br>この記事では、Copilotに資料を頼む3つの入口（Copilot Chat・Word・PowerPoint）の違いと、会議報告・工程の説明・営業向け・引き継ぎの場面別のプロンプトを、コピーして使える形で紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まずはこれだけ：資料作成の基本プロンプト</a></li><li><a href="#s2">Copilotで資料を作る3つの入口（Chat・Word・PowerPoint）</a></li><li><a href="#s3">場面別のプロンプト例（会議報告・工程の説明・営業向け・引き継ぎ）</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない場面と、会社で使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">まずはこれだけ：資料作成の基本プロンプト</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まずはこれだけ：資料作成の基本プロンプト</a></li><li><a href="#s2">Copilotで資料を作る3つの入口（Chat・Word・PowerPoint）</a></li><li><a href="#s3">場面別のプロンプト例（会議報告・工程の説明・営業向け・引き継ぎ）</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない場面と、会社で使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>生成AI</dt><dd>文章や画像などを、頼んだ内容に合わせて作るAI</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>Microsoft 365</dt><dd>WordやExcelなどをまとめて使える、Microsoft社のサービス</dd><dt>チャット</dt><dd>短い文を送り合ってやりとりする画面や、その会話</dd><dt>たたき台</dt><dd>あとで直す前提で作る、最初の案のこと</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>ライセンス</dt><dd>ソフトやサービスを使うための契約や権利のこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">まずはこれだけ：資料作成の基本プロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>Copilotの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
+<p>どの画面のCopilotに貼るかは、このあとの「Copilotで資料を作る3つの入口」の章で紹介します。</p>
 <p>最初の1本は、この型で試してみてください。【　】の中を、あなたの資料に書き換えます。</p>
 <div class="note">次の内容で、社内向けの資料の骨組み（構成案）を作ってください。<br>目的：【例：来週の生産会議で、先月の不良の原因と対策を報告し、設備の点検の時間を確保する承認をもらう】<br>読む人：【例：製造部の課長と、工程のリーダー3名。数字は見慣れているが、現場の細かい手順までは知らない】<br>骨組み：【例：全5枚。1枚目に結論、2枚目に数字、3枚目に原因、4枚目に対策、5枚目にお願いしたいこと】<br>各ページに「見出し（13文字くらい）」「本文の箇条書き3つ」「入れる図や表の案」を書いてください。<br>数字と固有名詞は【　】のままにして、私が後で入れます。私が渡していない事実は書き足さないでください。</div>
 <p>最後の2文がポイントです。社名や取引先、具体的な数字をCopilotに書かせず、骨組みができてから自分で入れると、入力欄に社外秘を打ち込まずにすみます。「渡していない事実は書き足さない」の一言で、ありそうな数字や原因を勝手に埋められることも減ります。</p>

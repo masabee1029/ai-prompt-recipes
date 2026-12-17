@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,12 +240,14 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html" class="on">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c7b6871.html">学習</a> ＞ 子どもの宿題を一緒に考えるときのAIプロンプト｜答えではなくヒントを引き出す使い方</div><article><a class="tag" href="../category/c7b6871.html">学習</a><span class="date">2026-10-16</span><h1>子どもの宿題を一緒に考えるときのAIプロンプト｜答えではなくヒントを引き出す使い方</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/homework-with-kids-prompt.jpg" alt="AIで作成したイメージ画像：子どもの宿題を一緒に考えるときのAIプロンプト｜答えではなくヒントを引き出す使い方"><div class="lead"><strong>この記事でわかること</strong>子どもの宿題をAIと一緒に考えるときに使えるプロンプトを紹介します。答えをすぐに出させず、ヒントや考え方を段階的に引き出す型、学年に合わせた説明、親が教え方に迷ったときの聞き方、うまくいかないときの直し方まで解説します。</div><p>子どもに宿題の質問をされて、「どう説明すればいいんだろう」と迷った経験はありませんか。<br>ChatGPT・Claude・GeminiなどのAIは、説明のしかたを考える相談相手としてとても便利です。ただし、そのまま答えを出させてしまうと、子ども自身が考える機会を奪ってしまうことにもなりかねません。<br>この記事では、AIを「答えを教える先生」ではなく「一緒に考えるヒント役」として使うためのプロンプトを紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIを使う前に決めておきたいこと</a></li><li><a href="#s2">答えを出させずにヒントを引き出す基本のプロンプト</a></li><li><a href="#s3">親が説明のしかたに迷ったときのプロンプト</a></li><li><a href="#s4">教科別に使える問いかけのプロンプト</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">使うときの注意点</a></li><li><a href="#s7">まとめ</a></li></ol></div><h2 id="s1">AIを使う前に決めておきたいこと</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIを使う前に決めておきたいこと</a></li><li><a href="#s2">答えを出させずにヒントを引き出す基本のプロンプト</a></li><li><a href="#s3">親が説明のしかたに迷ったときのプロンプト</a></li><li><a href="#s4">教科別に使える問いかけのプロンプト</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">使うときの注意点</a></li><li><a href="#s7">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd></dl></div><h2 id="s1">AIを使う前に決めておきたいこと</h2>
 <p>宿題にAIを使うときは、まず家庭の中でルールを決めておくと安心です。学校によってはAIの利用について方針を出している場合もあるので、先生からの案内があれば確認しておきましょう。</p>
 <p>決めておきたいのは、たとえば次のようなことです。</p>
 <ul><li>AIは「答えを聞く」ためではなく「考え方のヒントをもらう」ために使う</li><li>子どもだけで使うのか、保護者が一緒に使うのか</li><li>AIの説明が正しいかどうか、教科書と見比べて確かめる</li></ul>
 <p>AIはもっともらしい説明をしますが、計算ミスや事実の誤りが混ざることもあります。最終的には教科書や先生の説明を基準にする、という姿勢を親子で共有しておくことが大切です。</p>
 <h2 id="s2">答えを出させずにヒントを引き出す基本のプロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>まずは、どの教科でも使える基本の型です。【　】を書き換えて使います。</p>
 <div class="note">あなたは、小学生の家庭学習をサポートする、やさしい先生です。<br>子どもが【例：小学4年生】の宿題で、次の問題に取り組んでいます。<br>問題：【ここに問題文を入力】<br>答えはまだ教えないでください。<br>代わりに、子どもが自分で考えられるように、ヒントを3段階に分けて出してください。<br>1段階目はごく小さなヒント、3段階目は解き方の手前まで近づくヒントにしてください。<br>【例：小学4年生】が理解できる言葉で、短く書いてください。</div>
 <p>ポイントは、「答えはまだ教えないで」とはっきり伝えることと、ヒントを段階に分けてもらうことです。1段階目のヒントで子どもが気づけたら、そこで止めて自分で解いてもらいます。</p>

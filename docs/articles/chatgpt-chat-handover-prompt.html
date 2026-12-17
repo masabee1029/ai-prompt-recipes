@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,8 +241,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html" class="on">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c4092ed.html">基本</a> ＞ ChatGPT 引き継ぎ プロンプト｜新しいチャットに続きを渡すコピペ3選</div><article><a class="tag" href="../category/c4092ed.html">基本</a><span class="date">2026-12-09</span><h1>ChatGPT 引き継ぎ プロンプト｜新しいチャットに続きを渡すコピペ3選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-chat-handover-prompt.jpg" alt="AIで作成したイメージ画像：ChatGPT 引き継ぎ プロンプト｜新しいチャットに続きを渡すコピペ3選"><div class="lead"><strong>この記事でわかること</strong>ChatGPTの長いチャットを新しいチャットに引き継ぐプロンプトを3つ紹介します。結論は「いまのチャットに要約を作らせ、新しいチャットの最初に貼る」こと。うまくいかないときの直し方、社外秘を入れない注意、向かない場面もまとめました。</div><p>ChatGPTと長くやりとりしていたら、返事がずれてきた、前の話を忘れたようだ、と感じたことはありませんか？<br>結論からいうと、<strong>いまのチャットに「続きを渡すための要約」を作らせて、新しいチャットの最初に貼る</strong>と、続きから話しやすくなります。コピーして使えるプロンプトを3つ紹介します。</p>
 <p><strong>この記事でわかること：</strong> 引き継ぎが必要になる場面、要約を作らせるプロンプト、新しいチャットへの貼り方、うまくいかないときの直し方、向かない場面。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">なぜ引き継ぎが必要になるのか</a></li><li><a href="#s2">引き継ぎの3ステップ</a></li><li><a href="#s3">そのまま使えるプロンプト｜3つ</a></li><li><a href="#s4">引き継ぎメモに入れるといいこと</a></li><li><a href="#s5">引き継ぎのタイミングの目安</a></li><li><a href="#s6">社外秘は入れない</a></li><li><a href="#s7">うまくいかないときの直し方</a></li><li><a href="#s8">向かない人・注意点</a></li><li><a href="#s9">まとめ</a></li></ol></div><h2 id="s1">なぜ引き継ぎが必要になるのか</h2>
-<p>対話型AIは、1つのチャットの中で覚えていられる量に限りがあります。やりとりが長くなると、前半の内容が薄れて、返事がずれることがあります。どのくらいで限界になるかは、サービスやプランで違うので、<strong>「長くなってきたな」と感じたら、いったん区切る</strong>くらいの目安で十分です。</p>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">なぜ引き継ぎが必要になるのか</a></li><li><a href="#s2">引き継ぎの3ステップ</a></li><li><a href="#s3">そのまま使えるプロンプト｜3つ</a></li><li><a href="#s4">引き継ぎメモに入れるといいこと</a></li><li><a href="#s5">引き継ぎのタイミングの目安</a></li><li><a href="#s6">社外秘は入れない</a></li><li><a href="#s7">うまくいかないときの直し方</a></li><li><a href="#s8">向かない人・注意点</a></li><li><a href="#s9">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>チャット</dt><dd>短い文を送り合ってやりとりする画面や、その会話</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">なぜ引き継ぎが必要になるのか</h2>
+<p>対話型AI（文で話しかけると、文で答えるAI）は、1つのチャットの中で覚えていられる量に限りがあります。やりとりが長くなると、前半の内容が薄れて、返事がずれることがあります。どのくらいで限界になるかは、サービスやプランで違うので、<strong>「長くなってきたな」と感じたら、いったん区切る</strong>くらいの目安で十分です。</p>
 <p>そこで、いまのチャットの要点だけを持って、新しいチャットで続きをやります。引っ越しのときに、荷物を箱にまとめて運ぶのと同じです。</p>
 <figure class="fig"><img src="../img/fig/chatgpt-chat-handover-prompt-1.png" alt="説明用の図：引き継ぎの流れ。いまのチャットで要約を作らせる、コピーする、新しいチャットの最初に貼って続きを頼む" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>引き継ぎの流れ。いまのチャットで要約を作らせる、コピーする、新しいチャットの最初に貼って続きを頼む</figcaption></figure>
 <h2 id="s2">引き継ぎの3ステップ</h2>

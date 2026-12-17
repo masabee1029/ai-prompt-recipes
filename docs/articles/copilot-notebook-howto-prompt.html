@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -232,17 +242,19 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ Copilot Notebookの使い方｜資料をまとめて質問するプロンプトと、ワークスペースへの名前の変更</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-11-09</span><h1>Copilot Notebookの使い方｜資料をまとめて質問するプロンプトと、ワークスペースへの名前の変更</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/copilot-notebook-howto-prompt.jpg" alt="AIで作成したイメージ画像：Copilot Notebookの使い方｜資料をまとめて質問するプロンプトと、ワークスペースへの名前の変更"><div class="lead"><strong>この記事でわかること</strong>Copilot Notebookの使い方は、ノートブックを作って資料を追加し、その資料だけを根拠に質問すること。2026年10月後半から「Copilot ワークスペース」への名前の変更が順に進んでいます。資料をまとめて質問するコピペ用プロンプト、ライセンスごとの違い、うまくいかないときの直し方を2026年11月9日に公式ヘルプで確かめました。</div><p>会議の資料、前回の議事録、Excelの実績表。「全部まとめて読んで答えてくれたら」と思ったことはありませんか。<br>Copilot Notebookの使い方は、<strong>ノートブックを作って資料を追加し、「この資料だけ」を根拠にCopilotへ質問する</strong>、これだけです。Copilotは、OneDriveやメール、Web全体ではなく、追加した資料だけを使って答えます。<br>名前は変わり始めていて、<strong>2026年10月後半から「Copilot ワークスペース」という名前に順次切り替わっています</strong>。既存のノートブックは自動でワークスペースになり、中身は残ると案内されています。</p>
 <p><strong>確認日：2026年11月9日</strong>（操作の場所はMicrosoftの公式ヘルプで確認。画面や名前は変わることがあり、会社の管理者の設定で使えない場合もあります）</p>
 <p><strong>この記事でわかること</strong>：Copilot Notebookの作り方と、資料をまとめて質問するコピペ用プロンプト4つ。引き継ぎや案件の資料探しの時間を小さくできます。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">Copilot Notebookの使い方｜作るまでの4手順</a></li><li><a href="#s2">入れられる資料とライセンスの違い</a></li><li><a href="#s3">そのまま使えるプロンプト｜資料をまとめて質問する</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない人・注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">Copilot Notebookの使い方｜作るまでの4手順</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">Copilot Notebookの使い方｜作るまでの4手順</a></li><li><a href="#s2">入れられる資料とライセンスの違い</a></li><li><a href="#s3">そのまま使えるプロンプト｜資料をまとめて質問する</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">向かない人・注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>Microsoft 365</dt><dd>WordやExcelなどをまとめて使える、Microsoft社のサービス</dd><dt>チャット</dt><dd>短い文を送り合ってやりとりする画面や、その会話</dd><dt>ハルシネーション</dt><dd>AIが、もっともらしい間違いを自信ありげに答えること</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>ライセンス</dt><dd>ソフトやサービスを使うための契約や権利のこと</dd><dt>文字起こし</dt><dd>録音した声を、文字に直すこと</dd></dl></div><h2 id="s1">Copilot Notebookの使い方｜作るまでの4手順</h2>
 <p>公式ヘルプで確かめた流れは次のとおりです。ワークスペースへの切り替えの途中なので、画面の名前が少し違うことがあります。</p>
 <ol><li>Microsoft Copilotアプリ（m365.cloud.microsoft）を開き、左側の「ノートブック」を選びます。見つからないときは、左上のアプリ起動ツールから「ノートブック」を選びます</li><li>「すべてのノートブック」の一覧で「新しいノートブック」を選びます</li><li>名前を入れて、「参照にコンテンツを追加」で資料を足します</li><li>「作成」を選び、資料について質問します</li></ol>
-<p>資料の足し方は、検索、アップロード、OneDrive、URLの貼り付け、ドラッグ アンド ドロップが案内されています。</p>
+<p>資料の足し方は、検索、アップロード、OneDrive、URLの貼り付け、ドラッグ アンド ドロップ（ファイルをつかんで、画面の上で放す操作）が案内されています。</p>
 <p>会社の資料を入れる前に、<strong>会社の決まり（情報の持ち出し・AIの利用規程）を先に確かめる</strong>のが安心です。社外秘や個人情報の扱いは会社ごとに違います。プロンプトの中にも、会社で認められていない情報は書かないようにしましょう。</p>
 <h2 id="s2">入れられる資料とライセンスの違い</h2>
 <p>「うちの会社のCopilotで、どこまでできるの？」とよく聞かれるところです。ライセンスで、入れられる資料が変わります。公式ヘルプの表から、仕事でよく使うものを抜き出しました（執筆時点）。</p>
 <div class="tbl"><table><tr><th>資料の種類</th><th>Copilot Chat</th><th>Microsoft Copilot（アドオン）</th></tr><tr><td>Word・Excel・PowerPoint・PDF</td><td>使える</td><td>使える</td></tr><tr><td>OneNote・Loopのページ</td><td>使える</td><td>使える</td></tr><tr><td>添付ファイルつきのメールスレッド</td><td>使える</td><td>使える</td></tr><tr><td>Web等のURL</td><td>使えない</td><td>使える</td></tr><tr><td>Teamsのチャット、会議の文字起こし・要約</td><td>使えない</td><td>使える</td></tr><tr><td>SharePointとOneDrive</td><td>使えない</td><td>使える</td></tr><tr><td>1つのノートブックで回答に使われる資料</td><td>最大50個</td><td>最初の300個まで</td></tr></table></div>
+<p>表の「アドオン」は、追加で契約する分のことです。まとめると、Word・Excel・PowerPoint・PDFやメールを入れるだけなら、Copilot Chatでも足ります。WebのURL、Teamsのチャットや会議の記録、SharePointとOneDriveの資料も入れたいときは、Microsoft Copilot（アドオン）が要ります。あなたの会社がどちらなのかは、社内の管理者に聞くと早く分かります。</p>
 <p>使うには、Microsoft CopilotまたはCopilot Chatのライセンスが必要で、作成にはSharePointかOneDriveのライセンスも必要と案内されています。個人向けのMicrosoft 365 Personal・Family・Premiumでも利用できると書かれています。</p>
 <p>もうひとつ知っておきたいのは、<strong>Excelも資料として読めますが、ノートブックの中でグラフや画像を直接作ることはできない</strong>という点です。あなたの使い方は、「読んで答えてもらう」と「グラフを作ってもらう」のどちらでしょうか。</p>
 <h2 id="s3">そのまま使えるプロンプト｜資料をまとめて質問する</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、上の4手順でノートブックを作ったあとに使います。文例をコピーして、質問を入れる欄に貼り、【　】の中をあなたの内容に書き換えて送ります。</p>
 <p>私も最初は、資料を入れただけで「まとめて」と一言で頼み、ぼんやりした答えをもらってつまずきがちでした。よくあるつまずきで、「どの資料を、何のために、どんな形で」を書くと、答えが変わります。</p>
 <p>【　】の中を、あなたの仕事に置き換えてください。</p>
 <p><strong>1. 引き継ぎの全体像をつかむ</strong></p>

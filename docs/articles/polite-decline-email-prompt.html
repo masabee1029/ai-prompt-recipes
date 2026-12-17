@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,12 +240,14 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html" class="on">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/cc75625.html">文章</a> ＞ 断りのメールを角を立てずに書くプロンプト｜依頼・誘い・営業に使える</div><article><a class="tag" href="../category/cc75625.html">文章</a><span class="date">2026-10-13</span><h1>断りのメールを角を立てずに書くプロンプト｜依頼・誘い・営業に使える</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/polite-decline-email-prompt.jpg" alt="AIで作成したイメージ画像：断りのメールを角を立てずに書くプロンプト｜依頼・誘い・営業に使える"><div class="lead"><strong>この記事でわかること</strong>仕事の依頼や誘い、営業の連絡などを、相手との関係を保ちながら断るメールをAIに下書きしてもらうプロンプトを紹介します。状況別の例文と、うまくいかないときの直し方、送る前に確認したいポイントも解説します。</div><p>断りのメールは、書き出しから言葉選びまで迷うことが多く、送るまでに時間がかかりがちです。<br>AIに状況を伝えれば、丁寧さと分かりやすさのバランスがとれた下書きを作ってもらえます。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、角を立てずに断るためのプロンプトを紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">角を立てない断りメールの基本構成</a></li><li><a href="#s2">そのまま使える基本の断りメールプロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">送る前に確認したいこと</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">角を立てない断りメールの基本構成</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">角を立てない断りメールの基本構成</a></li><li><a href="#s2">そのまま使える基本の断りメールプロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">送る前に確認したいこと</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd><dt>チャット</dt><dd>短い文を送り合ってやりとりする画面や、その会話</dd><dt>機密情報</dt><dd>外にもらしてはいけない、大事な情報のこと</dd></dl></div><h2 id="s1">角を立てない断りメールの基本構成</h2>
 <p>AIに頼む前に、断りメールの基本的な流れを押さえておくと、出てきた下書きの良し悪しを判断しやすくなります。一般的には、次のような順番で書くと相手に受け入れられやすいとされています。</p>
 <ol><li>連絡や依頼へのお礼</li><li>結論（お引き受けできないこと）をはっきり伝える</li><li>差し支えのない範囲での理由</li><li>お詫びの言葉</li><li>代わりの提案や、今後につながる一言</li></ol>
 <p>大切なのは、結論をぼかしすぎないことです。遠回しすぎると「まだ可能性があるのかな」と相手に誤解され、かえって手間をかけてしまいます。AIへのプロンプトでも「断ることがはっきり伝わるように」と指示しておきましょう。</p>
 <figure class="fig"><img src="../img/fig/polite-decline-email-prompt-1.png" alt="説明用の図：お礼から代わりの提案まで5つの順番で、2番目の結論をはっきり書きます" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>お礼から代わりの提案まで5つの順番で、2番目の結論をはっきり書きます</figcaption></figure>
 <h2 id="s2">そのまま使える基本の断りメールプロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>まずは、どんな場面にも使える基本形です。【　】の部分を自分の状況に合わせて書き換えてください。</p>
 <div class="note">あなたはビジネスメールの文章に詳しいアシスタントです。以下の条件で、断りのメールの下書きを作成してください。<br>相手との関係：【例：取引先の担当者／社内の先輩／友人】<br>断る内容：【例：来月の新規案件の依頼】<br>断る理由（書いてよい範囲）：【例：現在の案件で手一杯のため】<br>代わりに提案できること：【例：再来月以降なら相談可能／なし】<br>条件：お礼→結論→理由→お詫び→今後の一言の順で書く／断ることがはっきり伝わるようにする／件名も提案する／300字程度<br>丁寧さの度合いを変えた案を2パターン出してください。</div>
 <p>2パターン出してもらうと、言い回しを比べながら選べるので、自分の感覚に近い文面を見つけやすくなります。</p>

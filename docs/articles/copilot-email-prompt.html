@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,7 +240,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ Copilotでメール作成するプロンプト（会社で使える頼み方）｜Outlookの下書きが3行の指示で整う</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-10-23</span><h1>Copilotでメール作成するプロンプト（会社で使える頼み方）｜Outlookの下書きが3行の指示で整う</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/copilot-email-prompt.jpg" alt="AIで作成したイメージ画像：Copilotでメール作成するプロンプト（会社で使える頼み方）｜Outlookの下書きが3行の指示で整う"><div class="lead"><strong>この記事でわかること</strong>Copilotでメール作成するプロンプトを、会社のOutlookでそのまま使える形で紹介します。相手・目的・入れる内容の3つを渡す基本の型、依頼・催促・お詫び・日程調整の場面別の例、Outlookの「下書き」の開き方、うまくいかないときの直し方、社外秘を入れないための線引きまでまとめました。</div><p>会社のPCにCopilot、入りましたよね。Outlookのメール作成画面にCopilotのボタンが出ていて、まだ押していない人も多いのではないでしょうか。<br>Copilotでメール作成するプロンプトは、「誰に・何のために・何を入れるか」の3行を書くだけで十分です。たとえば「取引先の課長に、納期を1週間延ばしてほしいお願い。理由は部品の入荷遅れ、代わりの案として分納を提案」と書けば、丁寧な下書きが出てきます。<br>この記事では、Outlookで下書きを頼む手順と、依頼・催促・お詫び・日程調整の場面別のプロンプトを、コピーして使える形で紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まずはこれだけ：基本のメール作成プロンプト</a></li><li><a href="#s2">Outlookでの下書きの開き方（公式のサポートページで確かめた手順）</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">会社で使うときの決まりと、社外秘の線引き</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">まずはこれだけ：基本のメール作成プロンプト</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">まずはこれだけ：基本のメール作成プロンプト</a></li><li><a href="#s2">Outlookでの下書きの開き方（公式のサポートページで確かめた手順）</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">会社で使うときの決まりと、社外秘の線引き</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>Copilot</dt><dd>Microsoft社のAI。WordやExcelなどの中でも使える</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>ライセンス</dt><dd>ソフトやサービスを使うための契約や権利のこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">まずはこれだけ：基本のメール作成プロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、コピーしてOutlookのCopilotの枠に貼り、【　】の中をあなたの内容に書き換えて使います。Copilotの枠の開き方は、次の章の手順1〜3で紹介します。</p>
 <p>最初の1通は、この型で試してみてください。【　】の中を、あなたの用事に書き換えます。</p>
 <div class="note">次の内容で、社外の相手に送るメールの下書きを書いてください。<br>相手：【例：取引先の購買課の課長】<br>目的：【例：納期を1週間延ばしてほしいお願い】<br>入れる内容：【例：理由は部品の入荷遅れ。代わりの案として、先に半分を納める分納を提案。来週の月曜までに返事をいただきたい】<br>文体：です・ます調で、丁寧で簡潔に。件名も1つ提案してください。<br>固有名詞と日付は【　】のままにして、私が後で入れます。</div>
 <p>最後の一文がポイントです。社名や個人名、具体的な日付をCopilotに書かせず、下書きができてから自分で入れると、入力欄に社外秘や個人情報を打ち込まずにすみます。</p>
@@ -238,7 +249,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <h2 id="s2">Outlookでの下書きの開き方（公式のサポートページで確かめた手順）</h2>
 <p>2026年10月時点のMicrosoftの公式サポートページでは、新しいOutlook（Windows）とウェブ版の手順が次のように案内されています。画面の名前は変わることがあるので、見つからないときは公式ページで確認してください。</p>
 <ol><li>「ホーム」から「新規メール」を選ぶ</li><li>本文の上のツールバーにあるCopilotのアイコンを選び、「下書き」を選ぶ（本文の中の「Copilotを使って下書き」の文字からも開けます）</li><li>Copilotの枠にプロンプトを入力する（提案されたプロンプトを選んで書き換えることもできます）</li><li>「生成」の矢印を選ぶ</li><li>できた下書きを読み、長さや文体の選択肢から調整するか、同じプロンプトでやり直すか、新しいプロンプトで作り直す</li><li>「保持する」を選び、本文を自分で直してから送る</li></ol>
-<p>Mac版、従来のOutlook、スマートフォンのアプリでも、Copilotのアイコンから「Copilotを使って下書き」を選ぶ流れは同じで、ボタンの名前（「挿入」「オプション」など）が少し違います。公式ページには、新しいOutlookとウェブ版ではテキスト形式のメールでは下書き機能が使えず、HTML形式にする必要があること、Copilotのボタンが出ないときは会社のIT管理者に確認することも書かれています。会社でCopilotがどの範囲まで使えるかは、契約（ライセンス）で変わります。</p>
+<p>Mac版、従来のOutlook、スマートフォンのアプリでも、Copilotのアイコンから「Copilotを使って下書き」を選ぶ流れは同じで、ボタンの名前（「挿入」「オプション」など）が少し違います。公式ページには、新しいOutlookとウェブ版ではテキスト形式のメールでは下書き機能が使えず、HTML形式（文字の色や大きさを変えられるメールの形式）にする必要があること、Copilotのボタンが出ないときは会社のIT管理者に確認することも書かれています。会社でCopilotがどの範囲まで使えるかは、契約（ライセンス）で変わります。</p>
 <h2 id="s3">場面別のアレンジプロンプト</h2>
 <p>基本の型が使えるようになったら、場面に合わせて「入れる内容」を変えていきます。会社でよくある4つの場面を紹介します。</p>
 <h3>社内への依頼（資料や数字を出してもらう）</h3>

@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,7 +241,7 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html" class="on">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/ccfc767.html">仕事</a> ＞ ChatGPT 引き継ぎ資料 プロンプト｜頭の中の仕事を、聞かれる順に書き出してもらうコピペ4選</div><article><a class="tag" href="../category/ccfc767.html">仕事</a><span class="date">2026-11-20</span><h1>ChatGPT 引き継ぎ資料 プロンプト｜頭の中の仕事を、聞かれる順に書き出してもらうコピペ4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-handover-document-prompt.jpg" alt="AIで作成したイメージ画像：ChatGPT 引き継ぎ資料 プロンプト｜頭の中の仕事を、聞かれる順に書き出してもらうコピペ4選"><div class="lead"><strong>この記事でわかること</strong>ChatGPTで引き継ぎ資料を作るプロンプトを、コピペで使える形にまとめました。結論は「自分で書くのではなく、ChatGPTに質問してもらい、答えた内容を資料の形に整えてもらう」こと。うまくいかないときの直し方と、社外秘を入れない注意、向かない場面も紹介します。</div><p>「異動が決まったけれど、引き継ぎ資料を書く時間がない」と、手が止まったことはありませんか。<br>ChatGPTで引き継ぎ資料を作るときは、<strong>自分で最初から書かず、ChatGPTに質問してもらい、答えた内容を資料の形に整えてもらう</strong>のが近道です。頭の中にある仕事は、聞かれると思い出せるものが多いからです。この記事では、コピペで使えるプロンプトを4つ紹介します。</p>
 <p><strong>この記事でわかること：</strong> 引き継ぎ資料を作るプロンプト4つ、うまくいかないときの直し方、社外秘を守るための注意。結論は、<strong>「質問してもらう → 答える → 整えてもらう」の3段階にする</strong>ことです。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">引き継ぎ資料が進まない理由は「何から書くか」</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">引き継ぎ資料が進まない理由は「何から書くか」</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">引き継ぎ資料が進まない理由は「何から書くか」</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>コピペ</dt><dd>文をコピーして、別の場所に貼り付けること</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd></dl></div><h2 id="s1">引き継ぎ資料が進まない理由は「何から書くか」</h2>
 <p>引き継ぎ資料が進まない原因は、書く力ではなく、<strong>「どこから、どこまで書くか」が決まっていない</strong>ことがほとんどです。</p>
 <ul><li>毎日やっていることは、自分には当たり前で、書く項目として思い浮かばない</li><li>書き始めると、例外やトラブルの話が増えて、終わりが見えなくなる</li><li>読む人が、何を知りたいのか分からない</li></ul>
 <p>ChatGPTに質問してもらうと、読む人の立場で「ここが分かりません」と聞いてくれるので、<strong>自分では気づけない抜け</strong>が見つかりやすくなります。</p>
@@ -240,6 +250,8 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <ul><li>引き継ぐ相手は、その仕事の経験があるか（初めてか、近い仕事をしてきたか）</li><li>引き継ぎの期限と、引き継ぎに使える時間</li><li>資料に入れてよい情報の範囲（会社の決まりで、AIに入れてはいけないものはないか）</li></ul>
 <p><strong>会社の決まり（情報の持ち出し・利用規程）を先に確かめ、社外秘や個人情報、取引先の名前、具体的な金額や品番は、AIに入れないでください。</strong> 「取引先A」「製品X」のように、置き換えた言葉で書けば、手順の形は伝わります。</p>
 <h2 id="s3">そのまま使えるプロンプト｜4つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPTの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>【　】の部分を、自分の仕事に書き換えて使ってください。</p>
 <p><strong>1. 質問してもらい、仕事の全体を書き出す</strong></p>
 <div class="note">あなたは、仕事の引き継ぎを手伝う、経験豊富な先輩です。<br>私は、【生産管理の事務】の仕事を、【後任の人】に引き継ぎます。<br>引き継ぎ資料を作るために、私に質問をしてください。<br>質問は1回に3つまでにして、私が答えたら、次の質問をしてください。<br>取引先の名前や金額などの具体的な情報は、私は書きません。</div>

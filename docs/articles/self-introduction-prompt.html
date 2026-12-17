@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,12 +240,14 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html" class="on">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/cc75625.html">文章</a> ＞ 自己紹介文をAIと書くプロンプト｜職場・SNS・地域の集まりで使える</div><article><a class="tag" href="../category/cc75625.html">文章</a><span class="date">2026-10-20</span><h1>自己紹介文をAIと書くプロンプト｜職場・SNS・地域の集まりで使える</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/self-introduction-prompt.jpg" alt="AIで作成したイメージ画像：自己紹介文をAIと書くプロンプト｜職場・SNS・地域の集まりで使える"><div class="lead"><strong>この記事でわかること</strong>ChatGPT・Claude・GeminiなどのAIと一緒に、自己紹介文を書くためのプロンプトを紹介します。材料の集め方、場面に合わせた長さと言葉づかい、話し言葉への直し方まで、コピーして使える型と、うまくいかないときの直し方をまとめました。</div><p>自己紹介の場面で、「何を話せばいいかな」と手が止まったことはありませんか。<br>新しい職場、SNSのプロフィール、子どもの学校や地域の集まりなど、自己紹介を求められる場面は意外と多いものです。<br>この記事では、あなたの経歴や好きなことを箇条書きで渡すだけで、AIが場面に合った自己紹介文に整えてくれるプロンプトを紹介します。【　】の部分を書き換えれば、そのままコピーして使えます。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">自己紹介文をAIと書くよいところ</a></li><li><a href="#s2">まずはこれだけ：基本の自己紹介プロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">自己紹介文をAIと書くよいところ</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">自己紹介文をAIと書くよいところ</a></li><li><a href="#s2">まずはこれだけ：基本の自己紹介プロンプト</a></li><li><a href="#s3">場面別のアレンジプロンプト</a></li><li><a href="#s4">うまくいかないときの直し方</a></li><li><a href="#s5">使うときの注意点</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd></dl></div><h2 id="s1">自己紹介文をAIと書くよいところ</h2>
 <p>自己紹介が難しく感じるのは、自分のことを自分で選んで並べる作業だからです。どれを話せば相手に伝わるのか、自分ではなかなか判断しにくいものです。</p>
 <p>AIに手伝ってもらうと、次のような点が楽になります。</p>
 <ul><li>思いつくまま書いた材料から、場面に合うものを選んでもらえる</li><li>同じ材料で、「職場向け」「SNS向け」など長さや言葉づかいの違う版を作ってもらえる</li><li>書き言葉を、声に出して話しやすい話し言葉に直してもらえる</li></ul>
 <p>AIが作る文章は、あくまで下書きです。最後にあなたの言葉で一言足すと、あなたらしさが伝わる自己紹介になります。</p>
 <h2 id="s2">まずはこれだけ：基本の自己紹介プロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>お使いのAI（ChatGPTなど）の入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>最初の1回は、この型を送るだけで大丈夫です。材料は思いつく順で、短い言葉のままでかまいません。</p>
 <div class="note">自己紹介文を一緒に作ってください。<br>使う場面：【例：新しい部署での朝礼】<br>聞く人：【例：これから一緒に働く10人ほどの同僚】<br>長さ：【例：話して1分ほど】<br>私についての材料：【例：前の部署では経理を担当／休日は近所を散歩する／最近パンを焼き始めた】<br>聞いた人に覚えてほしいこと：【例：数字の確認が得意なので、気軽に声をかけてほしい】<br>次の順で作ってください：1. 名前とあいさつ 2. これまでの仕事を1文 3. 人柄が伝わる話を1つ 4. 聞く人へのひとこと<br>材料にないことは書き足さず、足りないと思う点は最後に質問してください。</div>
 <p>最後の一文が大事です。AIは文章を整えるときに、ありそうな経歴や趣味を足してしまうことがあります。「材料にないことは書かないで」と伝えると、あなたの本当のことだけで組み立ててもらえます。</p>

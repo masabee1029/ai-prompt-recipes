@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -231,9 +241,9 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html" class="on">学習</a><a href="../category/cee1225.html">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/c7b6871.html">学習</a> ＞ ChatGPT 自己分析 プロンプト｜質問してもらって強みと価値観を言葉にする、コピペで使える4選</div><article><a class="tag" href="../category/c7b6871.html">学習</a><span class="date">2026-11-30</span><h1>ChatGPT 自己分析 プロンプト｜質問してもらって強みと価値観を言葉にする、コピペで使える4選</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/chatgpt-self-analysis-prompt.jpg" alt="AIで作成したイメージ画像：ChatGPT 自己分析 プロンプト｜質問してもらって強みと価値観を言葉にする、コピペで使える4選"><div class="lead"><strong>この記事でわかること</strong>ChatGPTで自己分析をするプロンプトを、コピペで使える形にまとめました。結論は「自分で答えを書かせず、ChatGPTに質問してもらう」こと。経験の振り返り、強みの言語化、価値観の整理、1枚のメモにまとめるまでの4つと、うまくいかないときの直し方がわかります。</div><p>「自分の強みは何ですか？」と聞かれて、言葉に詰まった経験はありませんか。<br>結論は、<strong>自分で答えを書こうとせず、ChatGPTに「質問してもらう」形で始める</strong>ことです。1問ずつ答えていくだけで、自分では気づきにくかった強みや価値観が、言葉になって見えてきます。</p>
 <p><strong>この記事でわかること：</strong> 自己分析のプロンプト4つ、1枚のメモにまとめる方法、うまくいかないときの直し方、個人情報を守る注意。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">自己分析は「質問されると」進みやすい</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">この方法が向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><h2 id="s1">自己分析は「質問されると」進みやすい</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">自己分析は「質問されると」進みやすい</a></li><li><a href="#s2">先に決めておく3つのこと</a></li><li><a href="#s3">そのまま使えるプロンプト｜4つ</a></li><li><a href="#s4">仕事の場面での使い方の例</a></li><li><a href="#s5">仕上げに、人の目で確かめる</a></li><li><a href="#s6">うまくいかないときの直し方</a></li><li><a href="#s7">この方法が向かない人・注意点</a></li><li><a href="#s8">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>棚卸し</dt><dd>これまでの経験や手持ちのものを、書き出して整理すること</dd><dt>社外秘</dt><dd>会社の外に出してはいけない情報のこと</dd><dt>利用規程</dt><dd>会社などが決めた、使い方のルールのこと</dd><dt>固有名詞</dt><dd>人・会社・商品などの、それだけを指す名前のこと</dd></dl></div><h2 id="s1">自己分析は「質問されると」進みやすい</h2>
 <p>自己分析が進みにくい理由の一つは、<strong>白紙に向かって、いきなり自分のことを書く</strong>ことです。何から書けばよいのか、わからなくなりがちです。</p>
-<p>ChatGPTは、質問を投げかける役が得意です（執筆時点での一般的な印象で、答え方は設定やモデルによって変わります）。そこで、役割を決めてお願いします。</p>
+<p>ChatGPTは、質問を投げかける役が得意です（執筆時点での一般的な印象で、答え方は設定やモデル（AIの種類）によって変わります）。そこで、役割を決めてお願いします。</p>
 <ul><li>ChatGPTは<strong>聞き役</strong>：1回に1つだけ質問する</li><li>あなたは<strong>答える役</strong>：思い出せる範囲で、短く答える</li><li>最後に、ChatGPTが<strong>まとめる役</strong>：答えの中から、共通する点を整理する</li></ul>
 <p>この3つの役割が決まると、会話の流れが作りやすくなります。</p>
 <figure class="fig"><img src="../img/fig/chatgpt-self-analysis-prompt-1.png" alt="説明用の図：自己分析は、振り返り、強み、価値観、まとめの4段階。1回に1つずつ質問してもらいます。" loading="lazy"><figcaption><span class="fig-tag">説明用の図</span>自己分析は、振り返り、強み、価値観、まとめの4段階。1回に1つずつ質問してもらいます。</figcaption></figure>
@@ -242,6 +252,9 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <ul><li><strong>なぜ自己分析をしたいのか</strong>：仕事の進め方を見直したい、今後の学びを決めたい、など</li><li><strong>振り返る範囲</strong>：直近3年、いまの会社に入ってから、など</li><li><strong>見せたくない情報</strong>：社名・取引先・個人名・金額</li></ul>
 <p><strong>会社の決まり（情報の持ち出し・利用規程）を先に確かめ、社外秘、取引先の名前、個人が特定できる情報は、ChatGPTに入れないでください。</strong> 経験を話すときは、「ある製造工程の改善」のように、固有名詞を伏せた書き方にします。</p>
 <h2 id="s3">そのまま使えるプロンプト｜4つ</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPTの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
+<p>2つ目からは、1つ目と同じ会話の続きで送ります。</p>
 <p>【　】の部分を、自分の内容に書き換えて使ってください。</p>
 <p><strong>1. 経験を振り返る質問をしてもらう</strong></p>
 <div class="note">あなたは、聞き上手なキャリアの相談相手です。私が【この3年間の仕事や暮らし】を振り返れるように、質問してください。<br>質問は、1回に1つだけにしてください。私が答えたら、次の質問をしてください。<br>質問は全部で5つにして、「うまくいったこと」「夢中になったこと」「苦手だったこと」を、それぞれ聞いてください。<br>社名や個人名は、私が答えない限り、聞かないでください。</div>

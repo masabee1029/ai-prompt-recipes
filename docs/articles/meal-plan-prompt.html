@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,10 +240,12 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html" class="on">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/cee1225.html">暮らし</a> ＞ 献立をAIに考えてもらうプロンプト｜冷蔵庫の食材から1週間分まで</div><article><a class="tag" href="../category/cee1225.html">暮らし</a><span class="date">2026-10-13</span><h1>献立をAIに考えてもらうプロンプト｜冷蔵庫の食材から1週間分まで</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/meal-plan-prompt.jpg" alt="AIで作成したイメージ画像：献立をAIに考えてもらうプロンプト｜冷蔵庫の食材から1週間分まで"><div class="lead"><strong>この記事でわかること</strong>毎日の献立をAIに考えてもらうためのプロンプトを紹介します。冷蔵庫にある食材から作れるメニュー、1週間分の献立と買い物リスト、家族の好みに合わせた調整まで、そのまま使える例文と、うまくいかないときの直し方をまとめました。</div><p>「今日の夕飯、何にしよう」と毎日考えるのは、意外と負担が大きいものです。<br>AIに食材や条件を伝えれば、献立のアイデアをいくつも出してもらえます。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、献立づくりのためのプロンプトを紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">献立づくりにAIを使うメリット</a></li><li><a href="#s2">冷蔵庫の食材から献立を考えるプロンプト</a></li><li><a href="#s3">1週間分の献立と買い物リストを作るプロンプト</a></li><li><a href="#s4">条件に合わせて調整するコツ</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">献立づくりにAIを使うメリット</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">献立づくりにAIを使うメリット</a></li><li><a href="#s2">冷蔵庫の食材から献立を考えるプロンプト</a></li><li><a href="#s3">1週間分の献立と買い物リストを作るプロンプト</a></li><li><a href="#s4">条件に合わせて調整するコツ</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd></dl></div><h2 id="s1">献立づくりにAIを使うメリット</h2>
 <p>献立を考えるときは、手元の食材、家族の好み、調理にかけられる時間、栄養のバランスなど、いくつもの条件を同時に考える必要があります。AIは、こうした条件をまとめて伝えると、それに合う候補を短時間で挙げてくれるのが得意です。</p>
 <p>一方で、AIは実際の冷蔵庫の中や、家族の細かな好みまでは知りません。条件を具体的に伝えるほど、自分の家に合った提案に近づきます。また、提案された料理の分量や調理時間はあくまで目安です。実際に作るときは、レシピ本や信頼できるレシピサイトなども参考にしてください。</p>
 <h2 id="s2">冷蔵庫の食材から献立を考えるプロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>まずは、今ある食材を使い切りたいときの基本形です。【　】を書き換えて使ってください。</p>
 <div class="note">今ある食材を使って、今日の夕食の献立を考えてください。<br>使いたい食材：【例：鶏もも肉、キャベツ半分、にんじん1本、卵4個】<br>家にある調味料：【例：しょうゆ、みそ、みりん、砂糖、塩、こしょう、ごま油】<br>人数：【例：大人2人、子ども1人】<br>調理時間：【例：30分以内】<br>条件：主菜1品と副菜1品の組み合わせを3パターン提案する／それぞれに簡単な作り方の手順を付ける／足りない食材があれば明記する</div>
 <p>「家にある調味料」を書いておくと、手元にないものを使うレシピが出にくくなります。3パターン出してもらうと、その日の気分に合わせて選べます。</p>

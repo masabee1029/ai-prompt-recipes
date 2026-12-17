@@ -38,6 +38,7 @@ article h3{font-size:18px;margin-top:28px;border-bottom:2px solid var(--line);pa
 .eyecatch{display:block;width:100%;height:auto;border-radius:12px;margin:8px 0 16px}
 .lead{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 16px;font-size:14px;margin:16px 0}
 .lead strong{display:block;color:var(--accent)}
+.gls{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}.gls dl{margin:6px 0 0}.gls dt{font-weight:700;margin-top:8px}.gls dd{margin:0;color:var(--muted)}
 .toc{background:var(--card);border:1px solid var(--line);border-top:4px solid var(--accent);border-radius:10px;padding:12px 20px;font-size:14px;margin:20px 0}
 .fig{margin:22px 0;text-align:center}.fig img{max-width:100%;height:auto;border-radius:8px;border:1px solid rgba(127,127,127,.25)}.fig figcaption{font-size:.9em;color:var(--muted,#666);margin-top:8px;line-height:1.6}.fig-tag{display:inline-block;font-size:.78em;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-right:6px;vertical-align:1px}
 .note{background:var(--card);border-left:4px solid var(--accent2);padding:10px 14px;border-radius:6px;margin:16px 0}
@@ -101,6 +102,15 @@ html,body{overflow-x:clip}
 .kxc.ready .kxc-path{stroke-dashoffset:1}.kxc.ready.in .kxc-path{stroke-dashoffset:0}
 .kxc-dot{fill:var(--bar);stroke:var(--card);stroke-width:2}.kxc-dot:hover{r:6}
 .kxc-ax{stroke:var(--line);stroke-width:1}.kxc-t{font-size:11px;fill:var(--muted)}.kxc-tv{font-size:12px;fill:var(--fg);font-weight:700}
+.kxc-col{display:flex;gap:6px;align-items:flex-end;height:260px;border-bottom:2px solid var(--muted);padding-top:26px;margin-top:8px}
+.kxc-cg{flex:1 1 0;min-width:0;height:100%;display:flex;flex-direction:column;justify-content:flex-end;position:relative}
+.kxc-cbs{flex:1;display:flex;gap:3px;align-items:flex-end;justify-content:center}
+.kxc-cb{flex:1 1 0;max-width:46px;height:var(--h);background:var(--s1);border-radius:5px 5px 0 0;position:relative;transition:height 1.2s cubic-bezier(.2,.8,.2,1)}
+.kxc-cb.s2{background:var(--s2)}.kxc.ready .kxc-cb{height:0}.kxc.ready.in .kxc-cb{height:var(--h)}
+.kxc-cb b{position:absolute;bottom:100%;left:50%;transform:translateX(-50%);font-size:11px;font-variant-numeric:tabular-nums;white-space:nowrap;padding-bottom:2px}
+.kxc-cb.s2 b{bottom:calc(100% + 13px)}
+.kxc-cl{position:absolute;top:100%;left:0;right:0;text-align:center;font-size:11px;line-height:1.3;padding-top:6px}
+.kxc-col+.kxc-note{margin-top:46px}.kxc-cleg{display:flex;gap:14px;flex-wrap:wrap;font-size:13px}
 @media (prefers-reduced-motion:reduce){.kxc *{transition:none!important}}
 
 /* theme: navy-notebook (2026-10-27) */
@@ -230,10 +240,12 @@ article p strong,article li strong,article td strong{font-weight:800;color:var(-
 <header><div class="wrap"><div class="top"><a class="logo" href="../index.html">そのまま使える<span>AIプロンプト</span>集</a><span class="tagline">コピペで使えるAIへの頼み方</span></div>
 <nav class="gnav"><a href="../index.html">ホーム</a><a href="../category/ccfc767.html">仕事</a><a href="../category/cc75625.html">文章</a><a href="../category/c7b6871.html">学習</a><a href="../category/cee1225.html" class="on">暮らし</a><a href="../category/c4092ed.html">基本</a></nav></div></header>
 <div class="wrap"><div class="layout"><main><div class="crumb"><a href="../index.html">ホーム</a> ＞ <a href="../category/cee1225.html">暮らし</a> ＞ 旅行の計画をAIと立てるプロンプト｜行き先選びから日程表・持ち物まで</div><article><a class="tag" href="../category/cee1225.html">暮らし</a><span class="date">2026-10-13</span><h1>旅行の計画をAIと立てるプロンプト｜行き先選びから日程表・持ち物まで</h1><p class="prline">※この記事はプロモーション（広告）を含みます</p><img class="eyecatch" src="../img/articles/travel-plan-prompt.jpg" alt="AIで作成したイメージ画像：旅行の計画をAIと立てるプロンプト｜行き先選びから日程表・持ち物まで"><div class="lead"><strong>この記事でわかること</strong>旅行の計画をAIに手伝ってもらうためのプロンプトを紹介します。行き先の候補出し、時間割つきの日程表、持ち物リストづくりまで、そのまま使える例文と、情報の確認方法やうまくいかないときの直し方を解説します。</div><p>旅行の計画は楽しい反面、行き先選びや移動手段、回る順番などを考えるのに時間がかかります。<br>AIに希望や条件を伝えると、計画のたたき台を手早く作ってもらえます。<br>この記事では、ChatGPT・Claude・Geminiなどで使える、旅行の計画づくりのためのプロンプトを紹介します。</p>
-<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIに任せられること・自分で確かめること</a></li><li><a href="#s2">行き先の候補を出してもらうプロンプト</a></li><li><a href="#s3">日程表を作ってもらうプロンプト</a></li><li><a href="#s4">持ち物リストや準備の段取りを作る</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><h2 id="s1">AIに任せられること・自分で確かめること</h2>
+<div class="toc"><strong>目次</strong><ol><li><a href="#s1">AIに任せられること・自分で確かめること</a></li><li><a href="#s2">行き先の候補を出してもらうプロンプト</a></li><li><a href="#s3">日程表を作ってもらうプロンプト</a></li><li><a href="#s4">持ち物リストや準備の段取りを作る</a></li><li><a href="#s5">うまくいかないときの直し方</a></li><li><a href="#s6">まとめ</a></li></ol></div><div class="gls"><strong>この記事に出てくる言葉</strong><dl><dt>プロンプト</dt><dd>AIに送る、お願いや質問の文のこと</dd><dt>ChatGPT</dt><dd>OpenAI社のAI。文で頼むと、文で答えてくれる</dd><dt>Gemini</dt><dd>Google社のAI。文で頼むと、文で答えてくれる</dd><dt>Claude</dt><dd>Anthropic社のAI。文で頼むと、文で答えてくれる</dd><dt>たたき台</dt><dd>あとで直す前提で作る、最初の案のこと</dd></dl></div><h2 id="s1">AIに任せられること・自分で確かめること</h2>
 <p>AIは、条件に合う行き先の候補を挙げたり、観光地を回る順番を考えたり、持ち物リストを作ったりするのが得意です。たくさんの情報を整理して、計画のたたき台を作る作業を大きく助けてくれます。</p>
 <p>一方で、AIが答える営業時間、料金、交通機関の時刻、イベントの開催日などは、古い情報だったり、事実と異なっていたりする可能性があります。ウェブ検索の機能を持つAIサービスもありますが、その場合でも情報が正確とは限りません（執筆時点）。<strong>AIの計画はたたき台として使い、予約や移動に関わる情報は必ず公式サイトなどで確認する</strong>、という使い分けが大切です。</p>
 <h2 id="s2">行き先の候補を出してもらうプロンプト</h2>
+<p>プロンプト（AIに送るお願いの文）の文例は、次の順番で使います。</p>
+<ol><li>下の文例をコピーします</li><li>ChatGPT・Claude・Geminiなど、お使いのAIの入力欄（文字を打ちこむ所）に貼ります</li><li>【　】の中をあなたの内容に書き換えて、送ります</li></ol>
 <p>行き先がまだ決まっていないときは、条件を伝えて候補を挙げてもらいましょう。【　】を書き換えて使ってください。</p>
 <div class="note">旅行の行き先の候補を考えてください。<br>出発地：【例：東京】<br>日程：【例：2泊3日、秋】<br>同行者：【例：夫婦2人】<br>したいこと：【例：温泉でゆっくりしたい、景色のよい場所を散歩したい】<br>避けたいこと：【例：長時間の移動、人混み】<br>移動手段：【例：電車中心】<br>条件：候補を5つ挙げる／それぞれのおすすめポイントと、気をつけたい点を1行ずつ書く／比較しやすいように表にまとめる</div>
 <p>「避けたいこと」も一緒に伝えるのがコツです。希望だけでなく苦手な条件を伝えると、自分たちに合わない候補を最初から外してもらえます。</p>
