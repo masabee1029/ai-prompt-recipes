@@ -187,12 +187,27 @@ def picks_box(cat, title, compact=False, slug=None, own=True):
 # ---------- ASP の提携広告（site.json の vc_ads＝バリューコマース、a8_ads＝A8.net。2026-10-23 追加） ----------
 VC_ADS = SITECFG.get("vc_ads", []) + SITECFG.get("a8_ads", [])
 
+def ads_for(cat, slug=""):
+    """出す広告を決める。site.json の ad_map に記事があれば、書いてある広告だけをその順で出す（[] なら出さない）。
+    読む人の困りごとに合わない広告を出さないため、記事ごとに決める（2026-12-23）。無い記事はカテゴリで選び、知らせる。"""
+    m = SITECFG.get("ad_map", {})
+    live = [a for a in VC_ADS if a.get("url")]
+    if slug in m:
+        out = []
+        for x in m[slug]:
+            name, note = (x, None) if isinstance(x, str) else x
+            a = next((a for a in live if a["name"] == name), None)
+            if a is None:
+                raise SystemExit("ad_map の広告名が見つからない: %s（%s）" % (name, slug))
+            out.append(dict(a, note=note) if note else a)
+        return out[:4]
+    print("[ad_map] 未設定の記事（カテゴリで選んだ）: %s" % slug)
+    return [a for a in live if (slug in a["slugs"] if a.get("slugs") else False) or (cat in a.get("cats", []) if a.get("slugs") else (not a.get("cats") or cat in a["cats"]))][:4]
+
 def vc_box(cat, slug=""):
     """記事のカテゴリに合う ASP 広告（cats が空なら全記事）を最大3件。広告がなければ何も出さない。"""
     e = html.escape
-    # 2026-11-22: slugs を持つ広告は、その記事だけに先頭で出す（記事の中身と合う広告を記事単位で選ぶため）
-    mine = [a for a in VC_ADS if a.get("url") and a.get("slugs") and slug in a["slugs"]]
-    ads = (mine + [a for a in VC_ADS if a.get("url") and not a.get("slugs") and (not a.get("cats") or cat in a["cats"])])[:4]  # 2026-10-27: 3→4 件
+    ads = ads_for(cat, slug)
     if not ads:
         return ""
     # バナー画像は 1 つの枠に 1 枚まで（並べすぎると記事が読みにくくなるため。画像つきの最初の広告だけ）

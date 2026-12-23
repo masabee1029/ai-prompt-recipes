@@ -919,19 +919,6 @@
    "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDQ+G9UMCQ+5GDG+609HT\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www25.a8.net/svt/bgt?aid=261023966984&wid=004&eno=01&mid=s00000025450001009000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www18.a8.net/0.gif?a8mat=4BENDQ+G9UMCQ+5GDG+609HT\" alt=\"\">"
   },
   {
-   "name": "GMKtec（ミニPC）",
-   "note": "机に置ける小さなPCで、AIの勉強用の1台に",
-   "btn": "公式ストアを見る",
-   "cats": [
-    "仕事",
-    "学習"
-   ],
-   "asp": "a8",
-   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QPYI+5W12+5YRHE",
-   "beacon": "https://www13.a8.net/0.gif?a8mat=4BENDR+7QPYI+5W12+5YRHE",
-   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QPYI+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261023967013&wid=004&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BENDR+7QPYI+5W12+5ZU29\" alt=\"\">"
-  },
-  {
    "name": "Qualit（中古パソコン）",
    "note": "12か月保証つきの中古PCで、学ぶための1台をそろえる",
    "btn": "中古PCを見る",
@@ -2150,5 +2137,100 @@
   "sub": "ChatGPT・Gemini対応／著者 まさび／500円・Kindle Unlimited 対象",
   "note": "絵が苦手でも、言葉で頼める39の頼み方を1冊にまとめました。作例の画像は載せていない、文字だけの本です。サイトとは別に書き下ろした内容です。",
   "btn": "Amazonで見る（Kindle）"
- }
+ },
+ "ads_off": [
+  {
+   "name": "GMKtec（ミニPC）",
+   "note": "机に置ける小さなPCで、AIの勉強用の1台に",
+   "btn": "公式ストアを見る",
+   "cats": [
+    "仕事",
+    "学習"
+   ],
+   "asp": "a8",
+   "url": "https://px.a8.net/svt/ejp?a8mat=4BENDR+7QPYI+5W12+5YRHE",
+   "beacon": "https://www13.a8.net/0.gif?a8mat=4BENDR+7QPYI+5W12+5YRHE",
+   "banner_html": "<a href=\"https://px.a8.net/svt/ejp?a8mat=4BENDR+7QPYI+5W12+5ZU29\" rel=\"nofollow\">\n<img border=\"0\" width=\"300\" height=\"250\" alt=\"\" src=\"https://www29.a8.net/svt/bgt?aid=261023967013&wid=004&eno=01&mid=s00000027479001007000&mc=1\"></a>\n<img border=\"0\" width=\"1\" height=\"1\" src=\"https://www12.a8.net/0.gif?a8mat=4BENDR+7QPYI+5W12+5ZU29\" alt=\"\">"
+  }
+ ],
+ "ad_map": {
+  "ai-delegation-boundary-prompt": [],
+  "ai-study-after-40-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "chatgpt-career-inventory-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "chatgpt-chat-handover-prompt": [],
+  "chatgpt-commute-time-killer-prompt": [],
+  "chatgpt-english-conversation-prompt": [],
+  "chatgpt-future-prediction-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "chatgpt-handover-document-prompt": [],
+  "chatgpt-honest-feedback-prompt": [],
+  "chatgpt-life-plan-prompt": [],
+  "chatgpt-manual-creation-prompt": [],
+  "chatgpt-novel-writing-prompt": [
+   "エックスサーバー",
+   "ConoHa WING（レンタルサーバー）"
+  ],
+  "chatgpt-self-analysis-prompt": [],
+  "copilot-document-creation-prompt": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "copilot-email-prompt": [],
+  "copilot-excel-macro-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "copilot-hallucination-prompt": [],
+  "copilot-manual-creation-prompt": [],
+  "copilot-notebook-howto-prompt": [],
+  "copilot-recording-transcription-prompt": [
+   "Notta Memo（AIボイスレコーダー）",
+   "Notta（AI文字起こし）",
+   "PLAUD（AIボイスレコーダー）"
+  ],
+  "copilot-work-use-prompt": [],
+  "english-email-prompt": [],
+  "exam-study-plan-prompt": [],
+  "excel-function-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "excel-table-to-document-prompt": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "gemini-honest-feedback-prompt": [],
+  "homework-with-kids-prompt": [],
+  "learn-weak-subject-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "meal-plan-prompt": [],
+  "meeting-agenda-prompt": [
+   "Notta（AI文字起こし）"
+  ],
+  "meeting-minutes-prompt": [
+   "Notta Memo（AIボイスレコーダー）",
+   "Notta（AI文字起こし）",
+   "PLAUD（AIボイスレコーダー）"
+  ],
+  "notebooklm-excel-sales-analysis-prompt": [
+   "Winスクール（プログラミングスクール）"
+  ],
+  "notebooklm-manual-creation-prompt": [],
+  "polite-decline-email-prompt": [],
+  "proposal-outline-prompt": [
+   "MiriCanvas（AIプレゼン）"
+  ],
+  "review-ai-answer-prompt": [],
+  "role-prompt-basics": [],
+  "self-introduction-prompt": [],
+  "summarize-long-text-prompt": [],
+  "travel-plan-prompt": [],
+  "work-memo-organize-prompt": [
+   "Notta（AI文字起こし）"
+  ],
+  "work-report-memo-prompt": []
+ },
+ "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
