@@ -1482,6 +1482,23 @@
     "学習タイマー",
     "10分の区切りが分かりやすい"
    ]
+  ],
+  "notebooklm-transcript-summary-prompt": [
+   [
+    "ICレコーダー",
+    "ICレコーダー",
+    "会議を録音する専用の道具"
+   ],
+   [
+    "NotebookLM 本",
+    "NotebookLMの本",
+    "資料のまとめ方を深める"
+   ],
+   [
+    "議事録 書き方 本",
+    "議事録の書き方の本",
+    "まとめの型が分かる"
+   ]
   ]
  },
  "rk_item_aff": "5867408e.a723d753.5867408f.9cd38db5",
@@ -2230,7 +2247,11 @@
   "work-memo-organize-prompt": [
    "Notta（AI文字起こし）"
   ],
-  "work-report-memo-prompt": []
+  "work-report-memo-prompt": [],
+  "notebooklm-transcript-summary-prompt": [
+   "Notta（AI文字起こし）",
+   "PLAUD（AIボイスレコーダー）"
+  ]
  },
  "_ad_map_note": "記事ごとに出す広告（name をそのまま、出す順）。[] は出さない。新しい記事を足したら必ず 1 行足す。選び方: 読む人の困りごとを、その広告が解くか。もう持っている物・お金を減らしたい人への買い物・心配を増やす物は出さない"
 }
